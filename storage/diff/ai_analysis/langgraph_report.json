@@ -1,0 +1,90 @@
+{
+    "project": "TestPilot AI",
+    "status": "analysis_completed",
+    "frame": {
+        "id": "0:10119",
+        "name": "Dashboard  # 5"
+    },
+    "screenshots": {
+        "figma": "/Users/macbook/Documents/testpilot-ai/storage/figma/screenshots/stack-admin-light-style-1/dashboard-5__0-10119.png",
+        "actual": "/Users/macbook/Documents/testpilot-ai/storage/actual/screenshots/stack-admin-light-style-1/dashboard-5__0-10119.png"
+    },
+    "metrics": {
+        "pixel_difference": 88.54,
+        "ssim": 0.344,
+        "regions": [
+            {
+                "x": 0,
+                "y": 80,
+                "width": 1440,
+                "height": 990,
+                "area": 1423067
+            },
+            {
+                "x": 1200,
+                "y": 13,
+                "width": 175,
+                "height": 47,
+                "area": 6941
+            },
+            {
+                "x": 67,
+                "y": 9,
+                "width": 148,
+                "height": 50,
+                "area": 3838
+            },
+            {
+                "x": 1091,
+                "y": 22,
+                "width": 40,
+                "height": 27,
+                "area": 995
+            },
+            {
+                "x": 363,
+                "y": 30,
+                "width": 62,
+                "height": 16,
+                "area": 598
+            },
+            {
+                "x": 598,
+                "y": 35,
+                "width": 81,
+                "height": 11,
+                "area": 485
+            },
+            {
+                "x": 1036,
+                "y": 19,
+                "width": 29,
+                "height": 31,
+                "area": 468
+            },
+            {
+                "x": 463,
+                "y": 35,
+                "width": 61,
+                "height": 11,
+                "area": 359
+            },
+            {
+                "x": 822,
+                "y": 34,
+                "width": 52,
+                "height": 16,
+                "area": 342
+            },
+            {
+                "x": 710,
+                "y": 35,
+                "width": 58,
+                "height": 11,
+                "area": 316
+            }
+        ]
+    },
+    "ai_analysis": "## Major Layout Differences\n- **Entire page structure differs:** the reference is a light admin/inbox dashboard with a left sidebar and email table; the actual screenshot is a hotel booking landing page with a top navigation bar and full-width photo hero.\n- The reference has a **fixed sidebar and compact 3-column mail workspace**. The actual page has a **single-page travel layout** with promotional imagery and an overlapping booking form.\n- The main content region differs almost completely, producing a broad mismatch below the header and across the full page.\n\n## Color Differences\n- The reference uses a **white/light-gray interface**, blue active states, and restrained pastel label colors.\n- The actual site uses a **photographic blue mountain/lake hero**, warm orange-gold navigation, white content, and dark blue/teal booking controls.\n- Blue is the dominant action color in both, but it appears in a much more saturated, brand-oriented form in the actual screenshot.\n\n## Typography Differences\n- The reference uses a **small, uniform sans-serif UI style** for navigation, labels, and email rows.\n- The actual screenshot combines:\n  - A serif hotel brand logo.\n  - Small sans-serif navigation text.\n  - Compact field labels and call-to-action text in the booking bar.\n- Text density and heading treatment are substantially different; the reference has a clear **\u201cInbox\u201d page heading**, while the actual page has no comparable dashboard heading.\n\n## Spacing and Alignment\n- The reference is organized around a narrow sidebar, a wide mail panel, and evenly spaced table rows. The actual layout is horizontally composed around the hotel navigation and a centered booking panel.\n- The actual screenshot places the booking form over the hero image near the lower portion; this concept is absent from the reference.\n- Header alignment also differs: the reference has search and profile controls across the upper right, whereas the actual site has hotel navigation and a reservations button.\n\n## Missing or Additional Elements\n- **Missing from the actual page:** dashboard/sidebar navigation, inbox folders, compose button, mail labels, email rows, pagination, search mail, and profile controls.\n- **Missing from the reference:** hotel branding, destination/property fields, check-in/check-out dates, room and guest selectors, promo code, booking button, and the landscape hero image.\n- **Additional in the actual page:** side \u201cOffers\u201d rail, primary hotel navigation, booking bar, and bottom floating controls.\n\n## Most Significant Mismatches\n1. **Complete information architecture mismatch:** this is a different application/page rather than a styling variation.\n2. The **reference is data-focused and white**, while the **actual page is image-led and travel-focused**.\n3. The biggest layout deviation is the replacement of the sidebar and inbox table with a **full-bleed hotel hero and booking interface**.\n4. The low SSIM **0.344** and high pixel difference **88.54** are consistent with these extensive structural and visual differences. This may indicate a wrong route, environment, or test asset being captured, rather than solely a localized implementation defect.",
+    "error": null
+}

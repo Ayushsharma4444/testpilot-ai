@@ -1,0 +1,1204 @@
+{
+    "total_frames": 133,
+    "successful": 133,
+    "failed": 0,
+    "frames": [
+        {
+            "node_id": "7:15447",
+            "name": "Plugin / file cover - 1",
+            "page": "\ud83d\udc8e Component",
+            "width": 1920.0,
+            "height": 1080.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/component/plugin-file-cover---1__7-15447.png"
+        },
+        {
+            "node_id": "0:2",
+            "name": "Dashboard  # 38",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-38__0-2.png"
+        },
+        {
+            "node_id": "0:190",
+            "name": "Dashboard  # 37",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-37__0-190.png"
+        },
+        {
+            "node_id": "0:325",
+            "name": "Dashboard  # 36",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-36__0-325.png"
+        },
+        {
+            "node_id": "0:465",
+            "name": "Dashboard  # 35",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-35__0-465.png"
+        },
+        {
+            "node_id": "0:600",
+            "name": "Dashboard  #34",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-34__0-600.png"
+        },
+        {
+            "node_id": "0:933",
+            "name": "Dashboard  #33",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-33__0-933.png"
+        },
+        {
+            "node_id": "0:1259",
+            "name": "Dashboard  #32",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-32__0-1259.png"
+        },
+        {
+            "node_id": "0:1574",
+            "name": "Dashboard  # 31",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-31__0-1574.png"
+        },
+        {
+            "node_id": "0:1706",
+            "name": "Dashboard  # 30",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-30__0-1706.png"
+        },
+        {
+            "node_id": "0:1846",
+            "name": "Dashboard  # 29",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-29__0-1846.png"
+        },
+        {
+            "node_id": "0:1901",
+            "name": "Dashboard  # 27",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-27__0-1901.png"
+        },
+        {
+            "node_id": "0:1945",
+            "name": "Dashboard  # 26",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-26__0-1945.png"
+        },
+        {
+            "node_id": "0:1985",
+            "name": "Dashboard  # 25",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-25__0-1985.png"
+        },
+        {
+            "node_id": "0:2346",
+            "name": "Dashboard  # 24",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-24__0-2346.png"
+        },
+        {
+            "node_id": "0:4524",
+            "name": "Dashboard  # 23",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-23__0-4524.png"
+        },
+        {
+            "node_id": "0:4855",
+            "name": "Dashboard  # 22",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-22__0-4855.png"
+        },
+        {
+            "node_id": "0:5022",
+            "name": "Dashboard  # 21",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-21__0-5022.png"
+        },
+        {
+            "node_id": "0:5202",
+            "name": "Dashboard  # 20",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-20__0-5202.png"
+        },
+        {
+            "node_id": "0:5404",
+            "name": "Dashboard  # 19",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-19__0-5404.png"
+        },
+        {
+            "node_id": "0:5991",
+            "name": "Dashboard  # 18",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-18__0-5991.png"
+        },
+        {
+            "node_id": "0:6568",
+            "name": "Dashboard  # 17",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-17__0-6568.png"
+        },
+        {
+            "node_id": "0:7214",
+            "name": "Dashboard  # 16",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-16__0-7214.png"
+        },
+        {
+            "node_id": "0:7532",
+            "name": "Dashboard  # 15",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-15__0-7532.png"
+        },
+        {
+            "node_id": "0:7775",
+            "name": "Dashboard  # 14",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-14__0-7775.png"
+        },
+        {
+            "node_id": "0:8018",
+            "name": "Dashboard  # 13",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-13__0-8018.png"
+        },
+        {
+            "node_id": "0:8270",
+            "name": "Dashboard  # 12",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-12__0-8270.png"
+        },
+        {
+            "node_id": "0:8522",
+            "name": "Dashboard  # 11",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-11__0-8522.png"
+        },
+        {
+            "node_id": "0:8721",
+            "name": "Dashboard  # 10",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-10__0-8721.png"
+        },
+        {
+            "node_id": "0:9001",
+            "name": "Dashboard  # 9",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-9__0-9001.png"
+        },
+        {
+            "node_id": "0:9222",
+            "name": "Dashboard  # 8",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-8__0-9222.png"
+        },
+        {
+            "node_id": "0:9473",
+            "name": "Dashboard  # 7",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-7__0-9473.png"
+        },
+        {
+            "node_id": "0:9808",
+            "name": "Dashboard  # 6",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-6__0-9808.png"
+        },
+        {
+            "node_id": "0:10119",
+            "name": "Dashboard  # 5",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-5__0-10119.png"
+        },
+        {
+            "node_id": "0:10439",
+            "name": "Dashboard  # 4",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-4__0-10439.png"
+        },
+        {
+            "node_id": "0:10693",
+            "name": "Dashboard  # 3",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-3__0-10693.png"
+        },
+        {
+            "node_id": "0:11040",
+            "name": "Dashboard  # 2",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-2__0-11040.png"
+        },
+        {
+            "node_id": "0:11258",
+            "name": "Dashboard  #1",
+            "page": "\ud83e\udd29 Stack Admin Light Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-1/dashboard-1__0-11258.png"
+        },
+        {
+            "node_id": "0:11557",
+            "name": "29",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/29__0-11557.png"
+        },
+        {
+            "node_id": "0:11710",
+            "name": "28",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/28__0-11710.png"
+        },
+        {
+            "node_id": "0:11809",
+            "name": "27",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/27__0-11809.png"
+        },
+        {
+            "node_id": "0:11912",
+            "name": "26",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/26__0-11912.png"
+        },
+        {
+            "node_id": "0:12009",
+            "name": "25",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/25__0-12009.png"
+        },
+        {
+            "node_id": "0:12113",
+            "name": "24",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/24__0-12113.png"
+        },
+        {
+            "node_id": "0:14255",
+            "name": "23",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/23__0-14255.png"
+        },
+        {
+            "node_id": "0:14550",
+            "name": "22",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/22__0-14550.png"
+        },
+        {
+            "node_id": "0:14682",
+            "name": "21",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/21__0-14682.png"
+        },
+        {
+            "node_id": "0:14826",
+            "name": "20",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/20__0-14826.png"
+        },
+        {
+            "node_id": "0:14992",
+            "name": "19",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/19__0-14992.png"
+        },
+        {
+            "node_id": "0:15561",
+            "name": "18",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/18__0-15561.png"
+        },
+        {
+            "node_id": "0:16102",
+            "name": "17",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/17__0-16102.png"
+        },
+        {
+            "node_id": "0:16712",
+            "name": "16",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/16__0-16712.png"
+        },
+        {
+            "node_id": "0:16994",
+            "name": "15",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/15__0-16994.png"
+        },
+        {
+            "node_id": "0:17201",
+            "name": "14",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/14__0-17201.png"
+        },
+        {
+            "node_id": "0:17408",
+            "name": "13",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/13__0-17408.png"
+        },
+        {
+            "node_id": "0:17624",
+            "name": "12",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/12__0-17624.png"
+        },
+        {
+            "node_id": "0:17840",
+            "name": "11",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/11__0-17840.png"
+        },
+        {
+            "node_id": "0:18003",
+            "name": "10",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/10__0-18003.png"
+        },
+        {
+            "node_id": "0:18247",
+            "name": "9",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/9__0-18247.png"
+        },
+        {
+            "node_id": "0:18432",
+            "name": "8",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/8__0-18432.png"
+        },
+        {
+            "node_id": "0:18647",
+            "name": "7",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/7__0-18647.png"
+        },
+        {
+            "node_id": "0:18946",
+            "name": "6",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/6__0-18946.png"
+        },
+        {
+            "node_id": "0:19221",
+            "name": "5",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/5__0-19221.png"
+        },
+        {
+            "node_id": "0:19505",
+            "name": "4",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/4__0-19505.png"
+        },
+        {
+            "node_id": "0:19753",
+            "name": "3",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/3__0-19753.png"
+        },
+        {
+            "node_id": "0:20093",
+            "name": "2",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/2__0-20093.png"
+        },
+        {
+            "node_id": "0:20272",
+            "name": "1",
+            "page": "\ud83d\ude0d Stack Admin Light Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-light-style-2/1__0-20272.png"
+        },
+        {
+            "node_id": "0:20532",
+            "name": "Dark 34",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-34__0-20532.png"
+        },
+        {
+            "node_id": "0:20649",
+            "name": "Dark 33",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-33__0-20649.png"
+        },
+        {
+            "node_id": "0:20713",
+            "name": "Dark 32",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-32__0-20713.png"
+        },
+        {
+            "node_id": "0:20782",
+            "name": "Dark 31",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-31__0-20782.png"
+        },
+        {
+            "node_id": "0:20846",
+            "name": "Dark 30",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-30__0-20846.png"
+        },
+        {
+            "node_id": "0:21105",
+            "name": "Dark 29",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-29__0-21105.png"
+        },
+        {
+            "node_id": "0:21357",
+            "name": "Dark 28",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-28__0-21357.png"
+        },
+        {
+            "node_id": "0:21598",
+            "name": "Dark 27",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-27__0-21598.png"
+        },
+        {
+            "node_id": "0:21660",
+            "name": "Dark 26",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-26__0-21660.png"
+        },
+        {
+            "node_id": "0:21729",
+            "name": "Dark 25",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-25__0-21729.png"
+        },
+        {
+            "node_id": "0:22042",
+            "name": "Dark 24",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-24__0-22042.png"
+        },
+        {
+            "node_id": "0:24149",
+            "name": "Dark 23",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-23__0-24149.png"
+        },
+        {
+            "node_id": "0:24408",
+            "name": "Dark 22",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-22__0-24408.png"
+        },
+        {
+            "node_id": "0:24505",
+            "name": "Dark 21",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-21__0-24505.png"
+        },
+        {
+            "node_id": "0:24614",
+            "name": "Dark 20",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-20__0-24614.png"
+        },
+        {
+            "node_id": "0:24744",
+            "name": "Dark 19",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-19__0-24744.png"
+        },
+        {
+            "node_id": "0:25278",
+            "name": "Dark 18",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-18__0-25278.png"
+        },
+        {
+            "node_id": "0:25784",
+            "name": "Dark 17",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-17__0-25784.png"
+        },
+        {
+            "node_id": "0:26359",
+            "name": "Dark 16",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-16__0-26359.png"
+        },
+        {
+            "node_id": "0:26619",
+            "name": "Dark 15",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-15__0-26619.png"
+        },
+        {
+            "node_id": "0:26807",
+            "name": "Dark 14",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-14__0-26807.png"
+        },
+        {
+            "node_id": "0:26995",
+            "name": "Dark 13",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-13__0-26995.png"
+        },
+        {
+            "node_id": "0:27192",
+            "name": "Dark 12",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-12__0-27192.png"
+        },
+        {
+            "node_id": "0:27389",
+            "name": "Dark 11",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-11__0-27389.png"
+        },
+        {
+            "node_id": "0:27527",
+            "name": "Dark 10",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-10__0-27527.png"
+        },
+        {
+            "node_id": "0:27752",
+            "name": "Dark 9",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-9__0-27752.png"
+        },
+        {
+            "node_id": "0:27918",
+            "name": "Dark 8",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-8__0-27918.png"
+        },
+        {
+            "node_id": "0:28099",
+            "name": "Dark 7",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-7__0-28099.png"
+        },
+        {
+            "node_id": "0:28376",
+            "name": "Dark 6",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-6__0-28376.png"
+        },
+        {
+            "node_id": "0:28615",
+            "name": "Dark 5",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-5__0-28615.png"
+        },
+        {
+            "node_id": "0:28881",
+            "name": "Dark 4",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-4__0-28881.png"
+        },
+        {
+            "node_id": "0:29093",
+            "name": "Dark 3",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-3__0-29093.png"
+        },
+        {
+            "node_id": "0:29397",
+            "name": "Dark 2",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-2__0-29397.png"
+        },
+        {
+            "node_id": "0:29541",
+            "name": "Dark 1",
+            "page": "\ud83d\ude0e Stack Admin Dark Style 1",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-1/dark-1__0-29541.png"
+        },
+        {
+            "node_id": "0:29766",
+            "name": "DD 29",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-29__0-29766.png"
+        },
+        {
+            "node_id": "0:29917",
+            "name": "DD 28",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-28__0-29917.png"
+        },
+        {
+            "node_id": "0:30015",
+            "name": "DD 27",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-27__0-30015.png"
+        },
+        {
+            "node_id": "0:30118",
+            "name": "DD 26",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-26__0-30118.png"
+        },
+        {
+            "node_id": "0:30213",
+            "name": "DD 25",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-25__0-30213.png"
+        },
+        {
+            "node_id": "0:30316",
+            "name": "DD 24",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-24__0-30316.png"
+        },
+        {
+            "node_id": "0:32457",
+            "name": "DD 23",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-23__0-32457.png"
+        },
+        {
+            "node_id": "0:32750",
+            "name": "DD 22",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-22__0-32750.png"
+        },
+        {
+            "node_id": "0:32881",
+            "name": "DD 21",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-21__0-32881.png"
+        },
+        {
+            "node_id": "0:33024",
+            "name": "DD 20",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-20__0-33024.png"
+        },
+        {
+            "node_id": "0:33188",
+            "name": "DD 19",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-19__0-33188.png"
+        },
+        {
+            "node_id": "0:33756",
+            "name": "DD 18",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-18__0-33756.png"
+        },
+        {
+            "node_id": "0:34296",
+            "name": "DD 17",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-17__0-34296.png"
+        },
+        {
+            "node_id": "0:34905",
+            "name": "DD 16",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-16__0-34905.png"
+        },
+        {
+            "node_id": "0:35277",
+            "name": "DD 15",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-15__0-35277.png"
+        },
+        {
+            "node_id": "0:35506",
+            "name": "DD 14",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-14__0-35506.png"
+        },
+        {
+            "node_id": "0:35735",
+            "name": "DD 13",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-13__0-35735.png"
+        },
+        {
+            "node_id": "0:35975",
+            "name": "DD 12",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-12__0-35975.png"
+        },
+        {
+            "node_id": "0:36215",
+            "name": "DD 11",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-11__0-36215.png"
+        },
+        {
+            "node_id": "0:36393",
+            "name": "DD 10",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-10__0-36393.png"
+        },
+        {
+            "node_id": "0:36661",
+            "name": "DD 9",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-9__0-36661.png"
+        },
+        {
+            "node_id": "0:36870",
+            "name": "DD 8",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-8__0-36870.png"
+        },
+        {
+            "node_id": "0:37085",
+            "name": "DD 7",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-7__0-37085.png"
+        },
+        {
+            "node_id": "0:37397",
+            "name": "DD 6",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-6__0-37397.png"
+        },
+        {
+            "node_id": "0:37697",
+            "name": "DD 5",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-5__0-37697.png"
+        },
+        {
+            "node_id": "0:37997",
+            "name": "DD 4",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-4__0-37997.png"
+        },
+        {
+            "node_id": "0:38244",
+            "name": "DD 3",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-3__0-38244.png"
+        },
+        {
+            "node_id": "0:38583",
+            "name": "DD 2",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-2__0-38583.png"
+        },
+        {
+            "node_id": "0:38761",
+            "name": "DD 1",
+            "page": "\ud83e\udd70 Stack Admin Dark Style 2",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/stack-admin-dark-style-2/dd-1__0-38761.png"
+        },
+        {
+            "node_id": "0:39020",
+            "name": "Nav Variation 3",
+            "page": "\ud83d\udce2 Bonus",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/bonus/nav-variation-3__0-39020.png"
+        },
+        {
+            "node_id": "0:39597",
+            "name": "Nav Variation 2",
+            "page": "\ud83d\udce2 Bonus",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/bonus/nav-variation-2__0-39597.png"
+        },
+        {
+            "node_id": "0:40121",
+            "name": "Nav Variation 1",
+            "page": "\ud83d\udce2 Bonus",
+            "width": 1440.0,
+            "height": 1070.0,
+            "status": "success",
+            "file_path": "storage/figma/screenshots/bonus/nav-variation-1__0-40121.png"
+        }
+    ]
+}

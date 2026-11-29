@@ -1,0 +1,2809 @@
+{
+    "generated_at": "2026-11-25T14:40:55.940072+00:00",
+    "total_frames": 133,
+    "successful": 133,
+    "failed": 0,
+    "captures": [
+        {
+            "frame_id": "7:15447",
+            "frame_name": "Plugin / file cover - 1",
+            "status": "success",
+            "viewport": {
+                "width": 1920,
+                "height": 1080,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/component/plugin-file-cover---1__7-15447.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:2",
+            "frame_name": "Dashboard  # 38",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-38__0-2.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:190",
+            "frame_name": "Dashboard  # 37",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-37__0-190.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:325",
+            "frame_name": "Dashboard  # 36",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-36__0-325.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:465",
+            "frame_name": "Dashboard  # 35",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-35__0-465.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:600",
+            "frame_name": "Dashboard  #34",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-34__0-600.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:933",
+            "frame_name": "Dashboard  #33",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-33__0-933.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:1259",
+            "frame_name": "Dashboard  #32",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-32__0-1259.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:1574",
+            "frame_name": "Dashboard  # 31",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-31__0-1574.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:1706",
+            "frame_name": "Dashboard  # 30",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-30__0-1706.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:1846",
+            "frame_name": "Dashboard  # 29",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-29__0-1846.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:1901",
+            "frame_name": "Dashboard  # 27",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-27__0-1901.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:1945",
+            "frame_name": "Dashboard  # 26",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-26__0-1945.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:1985",
+            "frame_name": "Dashboard  # 25",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-25__0-1985.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED",
+                "Permissions policy violation: compute-pressure is not allowed in this document."
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:2346",
+            "frame_name": "Dashboard  # 24",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-24__0-2346.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:4524",
+            "frame_name": "Dashboard  # 23",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-23__0-4524.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:4855",
+            "frame_name": "Dashboard  # 22",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-22__0-4855.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:5022",
+            "frame_name": "Dashboard  # 21",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-21__0-5022.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:5202",
+            "frame_name": "Dashboard  # 20",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-20__0-5202.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:5404",
+            "frame_name": "Dashboard  # 19",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-19__0-5404.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:5991",
+            "frame_name": "Dashboard  # 18",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-18__0-5991.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:6568",
+            "frame_name": "Dashboard  # 17",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-17__0-6568.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:7214",
+            "frame_name": "Dashboard  # 16",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-16__0-7214.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:7532",
+            "frame_name": "Dashboard  # 15",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-15__0-7532.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:7775",
+            "frame_name": "Dashboard  # 14",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-14__0-7775.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:8018",
+            "frame_name": "Dashboard  # 13",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-13__0-8018.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:8270",
+            "frame_name": "Dashboard  # 12",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-12__0-8270.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:8522",
+            "frame_name": "Dashboard  # 11",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-11__0-8522.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:8721",
+            "frame_name": "Dashboard  # 10",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-10__0-8721.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:9001",
+            "frame_name": "Dashboard  # 9",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-9__0-9001.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:9222",
+            "frame_name": "Dashboard  # 8",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-8__0-9222.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:9473",
+            "frame_name": "Dashboard  # 7",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-7__0-9473.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:9808",
+            "frame_name": "Dashboard  # 6",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-6__0-9808.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:10119",
+            "frame_name": "Dashboard  # 5",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-5__0-10119.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:10439",
+            "frame_name": "Dashboard  # 4",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-4__0-10439.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:10693",
+            "frame_name": "Dashboard  # 3",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-3__0-10693.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:11040",
+            "frame_name": "Dashboard  # 2",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-2__0-11040.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:11258",
+            "frame_name": "Dashboard  #1",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-1/dashboard-1__0-11258.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:11557",
+            "frame_name": "29",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/29__0-11557.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:11710",
+            "frame_name": "28",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/28__0-11710.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:11809",
+            "frame_name": "27",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/27__0-11809.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:11912",
+            "frame_name": "26",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/26__0-11912.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:12009",
+            "frame_name": "25",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/25__0-12009.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:12113",
+            "frame_name": "24",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/24__0-12113.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:14255",
+            "frame_name": "23",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/23__0-14255.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:14550",
+            "frame_name": "22",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/22__0-14550.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:14682",
+            "frame_name": "21",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/21__0-14682.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:14826",
+            "frame_name": "20",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/20__0-14826.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:14992",
+            "frame_name": "19",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/19__0-14992.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:15561",
+            "frame_name": "18",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/18__0-15561.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:16102",
+            "frame_name": "17",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/17__0-16102.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:16712",
+            "frame_name": "16",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/16__0-16712.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:16994",
+            "frame_name": "15",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/15__0-16994.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:17201",
+            "frame_name": "14",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/14__0-17201.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:17408",
+            "frame_name": "13",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/13__0-17408.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:17624",
+            "frame_name": "12",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/12__0-17624.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:17840",
+            "frame_name": "11",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/11__0-17840.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:18003",
+            "frame_name": "10",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/10__0-18003.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:18247",
+            "frame_name": "9",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/9__0-18247.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:18432",
+            "frame_name": "8",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/8__0-18432.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:18647",
+            "frame_name": "7",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/7__0-18647.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:18946",
+            "frame_name": "6",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/6__0-18946.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:19221",
+            "frame_name": "5",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/5__0-19221.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:19505",
+            "frame_name": "4",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/4__0-19505.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:19753",
+            "frame_name": "3",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/3__0-19753.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:20093",
+            "frame_name": "2",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/2__0-20093.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:20272",
+            "frame_name": "1",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-light-style-2/1__0-20272.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:20532",
+            "frame_name": "Dark 34",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-34__0-20532.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED",
+                "Permissions policy violation: compute-pressure is not allowed in this document."
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:20649",
+            "frame_name": "Dark 33",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-33__0-20649.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:20713",
+            "frame_name": "Dark 32",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-32__0-20713.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:20782",
+            "frame_name": "Dark 31",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-31__0-20782.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:20846",
+            "frame_name": "Dark 30",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-30__0-20846.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:21105",
+            "frame_name": "Dark 29",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-29__0-21105.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:21357",
+            "frame_name": "Dark 28",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-28__0-21357.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:21598",
+            "frame_name": "Dark 27",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-27__0-21598.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:21660",
+            "frame_name": "Dark 26",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-26__0-21660.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:21729",
+            "frame_name": "Dark 25",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-25__0-21729.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:22042",
+            "frame_name": "Dark 24",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-24__0-22042.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:24149",
+            "frame_name": "Dark 23",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-23__0-24149.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:24408",
+            "frame_name": "Dark 22",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-22__0-24408.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:24505",
+            "frame_name": "Dark 21",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-21__0-24505.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:24614",
+            "frame_name": "Dark 20",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-20__0-24614.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:24744",
+            "frame_name": "Dark 19",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-19__0-24744.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:25278",
+            "frame_name": "Dark 18",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-18__0-25278.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:25784",
+            "frame_name": "Dark 17",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-17__0-25784.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:26359",
+            "frame_name": "Dark 16",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-16__0-26359.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:26619",
+            "frame_name": "Dark 15",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-15__0-26619.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:26807",
+            "frame_name": "Dark 14",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-14__0-26807.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:26995",
+            "frame_name": "Dark 13",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-13__0-26995.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:27192",
+            "frame_name": "Dark 12",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-12__0-27192.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:27389",
+            "frame_name": "Dark 11",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-11__0-27389.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:27527",
+            "frame_name": "Dark 10",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-10__0-27527.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:27752",
+            "frame_name": "Dark 9",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-9__0-27752.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:27918",
+            "frame_name": "Dark 8",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-8__0-27918.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:28099",
+            "frame_name": "Dark 7",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-7__0-28099.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:28376",
+            "frame_name": "Dark 6",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-6__0-28376.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:28615",
+            "frame_name": "Dark 5",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-5__0-28615.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:28881",
+            "frame_name": "Dark 4",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-4__0-28881.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:29093",
+            "frame_name": "Dark 3",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-3__0-29093.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:29397",
+            "frame_name": "Dark 2",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-2__0-29397.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:29541",
+            "frame_name": "Dark 1",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-1/dark-1__0-29541.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:29766",
+            "frame_name": "DD 29",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-29__0-29766.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED",
+                "Permissions policy violation: compute-pressure is not allowed in this document."
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:29917",
+            "frame_name": "DD 28",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-28__0-29917.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED",
+                "Permissions policy violation: compute-pressure is not allowed in this document."
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:30015",
+            "frame_name": "DD 27",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-27__0-30015.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:30118",
+            "frame_name": "DD 26",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-26__0-30118.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:30213",
+            "frame_name": "DD 25",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-25__0-30213.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:30316",
+            "frame_name": "DD 24",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-24__0-30316.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED",
+                "Permissions policy violation: compute-pressure is not allowed in this document."
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:32457",
+            "frame_name": "DD 23",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-23__0-32457.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:32750",
+            "frame_name": "DD 22",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-22__0-32750.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:32881",
+            "frame_name": "DD 21",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-21__0-32881.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:33024",
+            "frame_name": "DD 20",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-20__0-33024.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:33188",
+            "frame_name": "DD 19",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-19__0-33188.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED",
+                "Permissions policy violation: compute-pressure is not allowed in this document."
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:33756",
+            "frame_name": "DD 18",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-18__0-33756.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:34296",
+            "frame_name": "DD 17",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-17__0-34296.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:34905",
+            "frame_name": "DD 16",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-16__0-34905.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:35277",
+            "frame_name": "DD 15",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-15__0-35277.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:35506",
+            "frame_name": "DD 14",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-14__0-35506.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:35735",
+            "frame_name": "DD 13",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-13__0-35735.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:35975",
+            "frame_name": "DD 12",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-12__0-35975.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:36215",
+            "frame_name": "DD 11",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-11__0-36215.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:36393",
+            "frame_name": "DD 10",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-10__0-36393.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:36661",
+            "frame_name": "DD 9",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-9__0-36661.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:36870",
+            "frame_name": "DD 8",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-8__0-36870.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:37085",
+            "frame_name": "DD 7",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-7__0-37085.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:37397",
+            "frame_name": "DD 6",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-6__0-37397.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:37697",
+            "frame_name": "DD 5",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-5__0-37697.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED",
+                "Permissions policy violation: compute-pressure is not allowed in this document."
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:37997",
+            "frame_name": "DD 4",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-4__0-37997.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:38244",
+            "frame_name": "DD 3",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-3__0-38244.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:38583",
+            "frame_name": "DD 2",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-2__0-38583.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:38761",
+            "frame_name": "DD 1",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/stack-admin-dark-style-2/dd-1__0-38761.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED",
+                "Permissions policy violation: compute-pressure is not allowed in this document."
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:39020",
+            "frame_name": "Nav Variation 3",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/bonus/nav-variation-3__0-39020.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:39597",
+            "frame_name": "Nav Variation 2",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/bonus/nav-variation-2__0-39597.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        },
+        {
+            "frame_id": "0:40121",
+            "frame_name": "Nav Variation 1",
+            "status": "success",
+            "viewport": {
+                "width": 1440,
+                "height": 1070,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/",
+            "screenshot_path": "storage/actual/screenshots/bonus/nav-variation-1__0-40121.png",
+            "http_status": 200,
+            "page_title": "Official Website of Himalaya Hotel Nainital | Near Mall Road",
+            "console_errors": [
+                "Access to script at 'https://embed.tawk.to/58bd0d9997fbd80a94f48efb/default' from origin 'https://www.himalayapavilion.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+                "Failed to load resource: net::ERR_FAILED"
+            ],
+            "page_errors": [],
+            "final_url": "https://www.himalayapavilion.com/hotel-himalaya-nainital/"
+        }
+    ]
+}

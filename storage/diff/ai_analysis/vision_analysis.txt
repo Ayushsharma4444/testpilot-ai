@@ -1,0 +1,32 @@
+**Overall assessment:** The screenshots appear to show two unrelated page implementations. This may indicate a wrong route or incorrect frame capture rather than a localized layout bug.
+
+### Major layout differences
+- **Reference:** Dashboard-style Inbox page with top header, left sidebar, mail-folders panel, and central email list.
+- **Actual:** Full-width hotel homepage with two stacked headers, scenic hero imagery, a bottom booking panel, and a left-edge “Offers” tab.
+- The reference uses a structured three-column application layout; the actual page uses a marketing/booking layout spanning the viewport.
+- The main mismatch begins below the top navigation and extends across nearly the entire screenshot.
+
+### Color differences
+- Reference: predominantly white/light gray, with blue used for Inbox/Compose actions and soft label colors.
+- Actual: deep blue and warm gold accents, with a dark overlay and orange/gold secondary navigation.
+- The actual hero is dominated by blue sky/water and green-brown mountains, while the reference is mostly neutral.
+
+### Typography differences
+- Reference: small, compact sans-serif text throughout the dashboard.
+- Actual: uses a serif wordmark for “Himalaya,” with sans-serif navigation and booking controls.
+- Navigation labels and hierarchy differ substantially; the reference uses application-style labels, while the actual page uses hotel-booking terminology.
+
+### Spacing and alignment
+- Reference: fixed sidebar widths, consistent row heights, and aligned Inbox controls and mail metadata.
+- Actual: larger full-viewport spacing, with content centered around the hotel navigation and booking controls anchored near the lower edge.
+- The actual page has no visible equivalent of the reference’s 200-pixel folder panel or central list-table alignment.
+
+### Missing or additional elements
+- **Missing from actual:** Dashboard heading, sidebar menu, Inbox folder list, label list, Compose button, email search area, mail rows, pagination, and profile controls.
+- **Additional in actual:** Hotel logo, room/navigation links, Reservations button, Offers tab, location/hotel/room search fields, date and guest controls, Promo Code, Book Now, and the chat-style floating control.
+
+### Most significant mismatches
+- The entire content model differs: email dashboard versus hotel booking website.
+- The top navigation patterns are unrelated.
+- The main reference content is replaced by a full-bleed image and booking interface.
+- Given the high pixel difference and low SSIM, the likely cause is capture mismatch—wrong route, wrong frame, or an intentionally alternate design—not a small CSS regression.
