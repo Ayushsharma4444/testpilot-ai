@@ -6,7 +6,7 @@ from pathlib import Path
 from copilot import CopilotClient
 from copilot.session_events import AssistantMessageData
 
-from app.agents.test_copilot_vision import get_image_pair
+from app.agents.test_copilot_vision import BACKEND_DIR, PROJECT_DIR, get_image_pair
 from app.schemas.visual_analysis import VisualQAAnalysis
 
 
@@ -89,7 +89,10 @@ Return only data matching the requested structured schema.
     )
 
     # Save structured result.
-    output_dir = Path("storage/diff/ai_analysis")
+    BACKEND_DIR = Path(__file__).resolve().parents[2]
+    PROJECT_DIR = BACKEND_DIR.parent
+    STORAGE_DIR = PROJECT_DIR / "storage"
+    output_dir = STORAGE_DIR / "diff" / "ai_analysis"
     output_dir.mkdir(parents=True, exist_ok=True)
 
     output_path = output_dir / "structured_vision_analysis.json"

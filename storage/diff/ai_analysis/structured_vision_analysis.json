@@ -1,0 +1,94 @@
+{
+    "project": "TestPilot AI",
+    "frame_id": "0:10119",
+    "frame_name": "Dashboard  # 5",
+    "screenshots": {
+        "figma": "/Users/macbook/Documents/testpilot-ai/storage/figma/screenshots/stack-admin-light-style-1/dashboard-5__0-10119.png",
+        "actual": "/Users/macbook/Documents/testpilot-ai/storage/actual/screenshots/stack-admin-light-style-1/dashboard-5__0-10119.png"
+    },
+    "metrics": {
+        "pixel_difference": 88.54,
+        "ssim": 0.344,
+        "regions": [
+            {
+                "x": 0,
+                "y": 80,
+                "width": 1440,
+                "height": 990,
+                "area": 1423067
+            },
+            {
+                "x": 1200,
+                "y": 13,
+                "width": 175,
+                "height": 47,
+                "area": 6941
+            },
+            {
+                "x": 67,
+                "y": 9,
+                "width": 148,
+                "height": 50,
+                "area": 3838
+            },
+            {
+                "x": 1091,
+                "y": 22,
+                "width": 40,
+                "height": 27,
+                "area": 995
+            },
+            {
+                "x": 363,
+                "y": 30,
+                "width": 62,
+                "height": 16,
+                "area": 598
+            },
+            {
+                "x": 598,
+                "y": 35,
+                "width": 81,
+                "height": 11,
+                "area": 485
+            },
+            {
+                "x": 1036,
+                "y": 19,
+                "width": 29,
+                "height": 31,
+                "area": 468
+            },
+            {
+                "x": 463,
+                "y": 35,
+                "width": 61,
+                "height": 11,
+                "area": 359
+            },
+            {
+                "x": 822,
+                "y": 34,
+                "width": 52,
+                "height": 16,
+                "area": 342
+            },
+            {
+                "x": 710,
+                "y": 35,
+                "width": 58,
+                "height": 11,
+                "area": 316
+            }
+        ]
+    },
+    "analysis": {
+        "result": "page_mismatch",
+        "figma_page_type": "Admin dashboard inbox",
+        "actual_page_type": "Hotel booking homepage",
+        "confidence": 0.99,
+        "findings": [],
+        "requires_human_review": false,
+        "summary": "The screenshots show completely different applications: an email/admin dashboard versus a hotel reservation website."
+    }
+}
