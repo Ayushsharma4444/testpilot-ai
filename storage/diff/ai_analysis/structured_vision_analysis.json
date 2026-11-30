@@ -1,94 +1,143 @@
 {
     "project": "TestPilot AI",
-    "frame_id": "0:10119",
-    "frame_name": "Dashboard  # 5",
+    "frame_id": "403:14",
+    "frame_name": "#1 - Dashboard",
     "screenshots": {
-        "figma": "/Users/macbook/Documents/testpilot-ai/storage/figma/screenshots/stack-admin-light-style-1/dashboard-5__0-10119.png",
-        "actual": "/Users/macbook/Documents/testpilot-ai/storage/actual/screenshots/stack-admin-light-style-1/dashboard-5__0-10119.png"
+        "figma": "/Users/macbook/Documents/testpilot-ai/storage/figma/screenshots/pages/1---dashboard__403-14.png",
+        "actual": "/Users/macbook/Documents/testpilot-ai/storage/actual/screenshots/pages/1---dashboard__403-14.png"
     },
     "metrics": {
-        "pixel_difference": 88.54,
-        "ssim": 0.344,
+        "pixel_difference": 10.04,
+        "ssim": 0.7875,
         "regions": [
             {
-                "x": 0,
-                "y": 80,
-                "width": 1440,
-                "height": 990,
-                "area": 1423067
+                "x": 227,
+                "y": 874,
+                "width": 346,
+                "height": 329,
+                "area": 62391
             },
             {
-                "x": 1200,
-                "y": 13,
-                "width": 175,
-                "height": 47,
-                "area": 6941
+                "x": 172,
+                "y": 1395,
+                "width": 695,
+                "height": 204,
+                "area": 47516
             },
             {
-                "x": 67,
-                "y": 9,
-                "width": 148,
-                "height": 50,
-                "area": 3838
+                "x": 865,
+                "y": 619,
+                "width": 604,
+                "height": 150,
+                "area": 27793
             },
             {
-                "x": 1091,
-                "y": 22,
-                "width": 40,
-                "height": 27,
-                "area": 995
+                "x": 880,
+                "y": 2422,
+                "width": 592,
+                "height": 52,
+                "area": 20756
             },
             {
-                "x": 363,
-                "y": 30,
-                "width": 62,
-                "height": 16,
-                "area": 598
+                "x": 131,
+                "y": 320,
+                "width": 924,
+                "height": 71,
+                "area": 14832
             },
             {
-                "x": 598,
-                "y": 35,
-                "width": 81,
-                "height": 11,
-                "area": 485
+                "x": 899,
+                "y": 1739,
+                "width": 569,
+                "height": 38,
+                "area": 13463
             },
             {
-                "x": 1036,
-                "y": 19,
-                "width": 29,
-                "height": 31,
-                "area": 468
+                "x": 1107,
+                "y": 1400,
+                "width": 78,
+                "height": 157,
+                "area": 9030
             },
             {
-                "x": 463,
-                "y": 35,
-                "width": 61,
-                "height": 11,
-                "area": 359
+                "x": 1198,
+                "y": 1387,
+                "width": 73,
+                "height": 157,
+                "area": 8487
             },
             {
-                "x": 822,
-                "y": 34,
-                "width": 52,
-                "height": 16,
-                "area": 342
+                "x": 591,
+                "y": 605,
+                "width": 63,
+                "height": 200,
+                "area": 7939
             },
             {
-                "x": 710,
-                "y": 35,
-                "width": 58,
-                "height": 11,
-                "area": 316
+                "x": 1299,
+                "y": 1415,
+                "width": 56,
+                "height": 172,
+                "area": 7690
             }
         ]
     },
     "analysis": {
-        "result": "page_mismatch",
-        "figma_page_type": "Admin dashboard inbox",
-        "actual_page_type": "Hotel booking homepage",
-        "confidence": 0.99,
-        "findings": [],
+        "result": "match",
+        "figma_page_type": "Dashboard",
+        "actual_page_type": "Dashboard",
+        "confidence": 0.98,
+        "findings": [
+            {
+                "title": "Date range differs",
+                "description": "The reference shows Nov 20, 2024\u2013Dec 19, 2024, while the actual page shows Jan 20, 2022\u2013Feb 09, 2022.",
+                "severity": "medium",
+                "category": "Content",
+                "bounding_box": {
+                    "x": 131.0,
+                    "y": 320.0,
+                    "width": 924.0,
+                    "height": 71.0
+                }
+            },
+            {
+                "title": "Chart metric is different",
+                "description": "The right chart in the reference is AVG Order Value, while the actual page displays Real Time Value.",
+                "severity": "medium",
+                "category": "Content",
+                "bounding_box": {
+                    "x": 865.0,
+                    "y": 619.0,
+                    "width": 604.0,
+                    "height": 150.0
+                }
+            },
+            {
+                "title": "Direct sales visualization differs",
+                "description": "The Direct VS Indirect card differs substantially in displayed values and chart proportions.",
+                "severity": "medium",
+                "category": "Visual mismatch",
+                "bounding_box": {
+                    "x": 227.0,
+                    "y": 874.0,
+                    "width": 346.0,
+                    "height": 329.0
+                }
+            },
+            {
+                "title": "Sales trend charts differ",
+                "description": "The lower sales charts have visibly different values and time-period plotting.",
+                "severity": "low",
+                "category": "Content",
+                "bounding_box": {
+                    "x": 172.0,
+                    "y": 1395.0,
+                    "width": 695.0,
+                    "height": 204.0
+                }
+            }
+        ],
         "requires_human_review": false,
-        "summary": "The screenshots show completely different applications: an email/admin dashboard versus a hotel reservation website."
+        "summary": "Both screenshots show the same dashboard page with the same overall structure. Several header, metric, and chart data values differ from the reference."
     }
 }

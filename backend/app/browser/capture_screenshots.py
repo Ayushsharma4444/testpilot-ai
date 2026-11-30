@@ -128,7 +128,22 @@ def get_viewport(frame: dict) -> tuple[int, int]:
 async def capture_screenshots():
 
     frames = load_frames()
+
+    # TEMPORARY FILTER: Test only Dashboard #1
+    TEST_FRAME_IDS = {"403:14"}
+
+    frames = [
+        frame
+        for frame in frames
+        if str(frame.get("id")) in TEST_FRAME_IDS
+    ]
+
+    if not frames:
+        raise ValueError("No matching Figma frames found!")
+
     routes = load_route_map()
+
+    print(f"Selected frames for testing: {len(frames)}")
 
     OUTPUT_DIR.mkdir(
         parents=True,
