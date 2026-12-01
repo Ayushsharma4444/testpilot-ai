@@ -1,6 +1,6 @@
 {
     "project": "TestPilot AI",
-    "generated_at": "2026-12-01T13:19:53.631745+00:00",
+    "generated_at": "2026-12-01T13:33:13.068643+00:00",
     "target": {
         "frame_id": "403:14",
         "frame_name": "#1 - Dashboard",
@@ -32,7 +32,7 @@
                 "http_status": 200,
                 "url": "https://mosaic.cruip.com/"
             },
-            "executed_at": "2026-12-01T13:19:52.435498+00:00"
+            "executed_at": "2026-12-01T13:33:11.947083+00:00"
         },
         {
             "test_id": "body-rendered",
@@ -42,7 +42,7 @@
             "details": {
                 "text_length": 1971
             },
-            "executed_at": "2026-12-01T13:19:52.442561+00:00"
+            "executed_at": "2026-12-01T13:33:11.963491+00:00"
         },
         {
             "test_id": "page-title",
@@ -52,7 +52,7 @@
             "details": {
                 "title": "Vite App"
             },
-            "executed_at": "2026-12-01T13:19:52.444220+00:00"
+            "executed_at": "2026-12-01T13:33:11.965231+00:00"
         },
         {
             "test_id": "document-ready",
@@ -62,7 +62,7 @@
             "details": {
                 "ready_state": "complete"
             },
-            "executed_at": "2026-12-01T13:19:52.445238+00:00"
+            "executed_at": "2026-12-01T13:33:11.966424+00:00"
         },
         {
             "test_id": "horizontal-overflow",
@@ -74,7 +74,7 @@
                 "viewport_width": 1520,
                 "overflow": 0
             },
-            "executed_at": "2026-12-01T13:19:52.446492+00:00"
+            "executed_at": "2026-12-01T13:33:11.968037+00:00"
         },
         {
             "test_id": "invalid-links",
@@ -84,7 +84,7 @@
             "details": {
                 "total_links": 125
             },
-            "executed_at": "2026-12-01T13:19:52.474513+00:00"
+            "executed_at": "2026-12-01T13:33:11.997722+00:00"
         },
         {
             "test_id": "broken-images",
@@ -94,7 +94,7 @@
             "details": {
                 "total_images": 6
             },
-            "executed_at": "2026-12-01T13:19:52.481904+00:00"
+            "executed_at": "2026-12-01T13:33:12.001151+00:00"
         }
     ],
     "scenarios": [

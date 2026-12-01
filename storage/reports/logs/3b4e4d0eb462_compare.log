@@ -1,0 +1,23 @@
+
+========== TESTPILOT VISUAL ENGINE ==========
+
+Figma Frames: 39
+Actual Screenshots: 1
+Matching Frames: 1
+
+[1/1] Comparing: #1 - Dashboard
+Pixel Difference: 10.04%
+SSIM: 0.7875
+Regions: 511
+
+========== COMPARISON SUMMARY ==========
+Matching Frames: 1
+Compared: 1
+Dimension Mismatches: 0
+Failed: 0
+Average SSIM: 0.7875
+Average Pixel Difference: 10.04%
+
+Report: /Users/macbook/Documents/testpilot-ai/storage/diff/comparison_report.json
+
+Visual comparison completed!

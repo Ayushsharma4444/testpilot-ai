@@ -1,0 +1,14 @@
+
+========== TESTPILOT FINDING PROCESSOR ==========
+
+PAGE VERDICT: match
+Raw Findings: 3
+Confirmed Bugs: 2
+Observations: 1
+Needs Review: 0
+Duplicates Removed: 0
+
+Processed report:
+/Users/macbook/Documents/testpilot-ai/storage/diff/ai_analysis/processed_findings.json
+
+Finding processing completed!

@@ -84,21 +84,21 @@
     },
     "analysis": {
         "result": "match",
-        "figma_page_type": "dashboard",
-        "actual_page_type": "dashboard",
+        "figma_page_type": "Dashboard",
+        "actual_page_type": "Dashboard",
         "confidence": 0.99,
         "findings": [
             {
                 "finding_type": "content_mismatch",
                 "category": "content",
-                "severity": "medium",
+                "severity": "high",
                 "is_bug": true,
-                "title": "Different summary chart component",
-                "description": "The upper-right summary card differs from the reference beyond dynamic data.",
-                "expected": "An \"AVG Order Value\" card showing the reference average-order chart.",
-                "actual": "A \"Real Time Value\" card is shown in the corresponding position.",
-                "recommendation": "Restore the AVG Order Value component and title unless the implemented page intentionally changed its specification.",
-                "confidence": 0.98,
+                "title": "Middle-right card content differs",
+                "description": "The reference middle-right card is an \"Avg Order Value\" sales summary, while the deployed page shows a \"Real Time Value\" line chart.",
+                "expected": "An \"Avg Order Value\" card displaying the referenced bar-based comparison.",
+                "actual": "A \"Real Time Value\" card with a live-value line chart.",
+                "recommendation": "Restore the dashboard component specified in the reference, or confirm whether the deployed configuration intentionally replaced it.",
+                "confidence": 0.99,
                 "bounding_box": {
                     "x": 865,
                     "y": 619,
@@ -110,52 +110,38 @@
             {
                 "finding_type": "visual_defect",
                 "category": "extra_element",
-                "severity": "low",
+                "severity": "medium",
                 "is_bug": true,
-                "title": "GitHub promotion banner overlays the page",
-                "description": "An extra fixed-position promotional banner appears over the lower-right side of the deployed dashboard and is absent from the reference.",
-                "expected": "No promotional banner over the Income/Expenses section.",
-                "actual": "A \"Download on GitHub \u2014 Check Premium Version\" banner is displayed over the lower-right area.",
-                "recommendation": "Remove the banner or render it outside the dashboard viewport/content area.",
-                "confidence": 0.96,
+                "title": "Unexpected GitHub download banner",
+                "description": "The deployed page displays a fixed bottom-right promotion for downloading GitHub and checking a premium version; this element is absent from the reference.",
+                "expected": "No promotional banner over the bottom-right dashboard content.",
+                "actual": "A visible \"Download on GitHub \u00b7 Check Premium Version\" banner appears in the lower-right corner.",
+                "recommendation": "Remove the unintended promotion or add it to the approved design.",
+                "confidence": 0.99,
                 "bounding_box": {
-                    "x": 1071,
-                    "y": 2398,
-                    "width": 353,
-                    "height": 58
+                    "x": 880,
+                    "y": 2422,
+                    "width": 592,
+                    "height": 52
                 },
                 "requires_human_review": false
             },
             {
                 "finding_type": "dynamic_content",
-                "category": "chart",
+                "category": "content",
                 "severity": "info",
                 "is_bug": false,
-                "title": "Dashboard date and chart data differ",
-                "description": "Dates, sales values, order values, chart points, and other dashboard metrics vary between the reference and deployed page.",
-                "expected": "Dashboard metrics may reflect the dataset and date range for the selected period.",
-                "actual": "The deployed page uses a Jan-Feb 2022 date range and different chart values.",
-                "recommendation": "Verify against the intended live dataset and date range; no visual defect is confirmed solely from these changes.",
-                "confidence": 0.99,
-                "bounding_box": null,
-                "requires_human_review": false
-            },
-            {
-                "finding_type": "dynamic_content",
-                "category": "chart",
-                "severity": "info",
-                "is_bug": false,
-                "title": "Customer, sales, and channel figures differ",
-                "description": "Several table and card numbers differ in areas such as sales, refunds, channels, and customers.",
-                "expected": "Numerical dashboard values may change with live data.",
-                "actual": "The deployed page shows different values and date ranges for the same dashboard components.",
-                "recommendation": "Treat these differences as dynamic unless a specific static value is specified.",
-                "confidence": 0.97,
+                "title": "Date and dashboard values differ",
+                "description": "The date range and several dashboard metrics/chart values are different between the screenshots.",
+                "expected": "Different dated or time-varying dashboard data is acceptable when not constrained by the reference.",
+                "actual": "The deployed screenshot uses a newer date range and different values and chart points than the reference.",
+                "recommendation": "Treat these differences as dynamic data unless static values were specified.",
+                "confidence": 0.96,
                 "bounding_box": null,
                 "requires_human_review": false
             }
         ],
         "requires_human_review": false,
-        "summary": "Both screenshots show the same Acme dashboard page. The primary confirmed mismatch is a static component/title mismatch in the upper-right card, plus an extra GitHub promotional banner in the deployed view. Remaining metric, date, and chart differences appear to be dynamic dashboard content."
+        "summary": "Both screenshots show the same Acme Inc. dashboard page. The main confirmed mismatch is that the deployed page replaces the reference \"Avg Order Value\" card with \"Real Time Value\" and adds an unexpected bottom-right promotional banner. Date ranges and chart numbers vary naturally and are not confirmed bugs."
     }
 }

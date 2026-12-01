@@ -58,11 +58,11 @@
                 "height": 2506
             },
             "pixel_difference_percentage": 10.04,
-            "different_pixels": 382273,
+            "different_pixels": 382279,
             "total_pixels": 3809120,
             "ssim_score": 0.7875,
             "ssim_percentage": 78.75,
-            "difference_regions_count": 510,
+            "difference_regions_count": 511,
             "difference_regions": [
                 {
                     "x": 227,
@@ -289,13 +289,6 @@
                     "area": 2082
                 },
                 {
-                    "x": 902,
-                    "y": 813,
-                    "width": 576,
-                    "height": 11,
-                    "area": 2062
-                },
-                {
                     "x": 899,
                     "y": 513,
                     "width": 125,
@@ -308,6 +301,13 @@
                     "width": 16,
                     "height": 137,
                     "area": 2040
+                },
+                {
+                    "x": 902,
+                    "y": 813,
+                    "width": 576,
+                    "height": 11,
+                    "area": 2027
                 },
                 {
                     "x": 880,

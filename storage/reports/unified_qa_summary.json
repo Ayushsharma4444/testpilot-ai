@@ -1,0 +1,65 @@
+{
+    "project": "TestPilot AI",
+    "run_id": "3b4e4d0eb462",
+    "generated_at": "2026-12-01T13:34:02.925489+00:00",
+    "pipeline_status": "completed",
+    "stages": {
+        "capture": "success",
+        "comparison": "success",
+        "visual_analysis": "success",
+        "finding_processor": "success",
+        "functional_tests": "success",
+        "excel_report": "success"
+    },
+    "visual_qa": {
+        "page_verdict": "match",
+        "confidence": 0.99,
+        "summary": "Both screenshots show the same Acme Inc. dashboard page. The main confirmed mismatch is that the deployed page replaces the reference \"Avg Order Value\" card with \"Real Time Value\" and adds an unexpected bottom-right promotional banner. Date ranges and chart numbers vary naturally and are not confirmed bugs.",
+        "comparison": {
+            "total_frames": 39,
+            "compared": 1,
+            "average_ssim": 0.7875,
+            "average_pixel_difference": 10.04
+        },
+        "finding_statistics": {
+            "raw_findings": 3,
+            "confirmed_bugs": 2,
+            "observations": 1,
+            "needs_review": 0,
+            "duplicates_removed": 0
+        }
+    },
+    "functional_qa": {
+        "summary": {
+            "overall_status": "passed",
+            "total_checks": 7,
+            "passed": 7,
+            "failed": 0,
+            "skipped": 0,
+            "scenario_total": 2,
+            "scenario_passed": 2,
+            "scenario_failed": 0
+        },
+        "diagnostics": {
+            "console_errors": [],
+            "page_errors": [],
+            "request_failures": [],
+            "http_errors": []
+        }
+    },
+    "artifacts": {
+        "comparison_report": "/Users/macbook/Documents/testpilot-ai/storage/diff/comparison_report.json",
+        "ai_analysis": "/Users/macbook/Documents/testpilot-ai/storage/diff/ai_analysis/structured_vision_analysis.json",
+        "processed_findings": "/Users/macbook/Documents/testpilot-ai/storage/diff/ai_analysis/processed_findings.json",
+        "functional_report": "/Users/macbook/Documents/testpilot-ai/storage/actual/functional/functional_test_report.json",
+        "excel_report": "/Users/macbook/Documents/testpilot-ai/storage/reports/TestPilot_QA_Report.xlsx",
+        "execution_logs": {
+            "capture": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_capture.log",
+            "compare": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_compare.log",
+            "visual_analysis": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_visual_analysis.log",
+            "finding_processor": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_finding_processor.log",
+            "functional_tests": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_functional_tests.log",
+            "excel_report": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_excel_report.log"
+        }
+    }
+}
