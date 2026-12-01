@@ -36,5 +36,62 @@
         }
     ],
 
-    "scenarios": []
+   "scenarios": [
+        {
+            "id": "dashboard-search-modal",
+            "steps": [
+                {
+                    "action": "assert_visible",
+                    "selector": "button[aria-controls='search-modal']"
+                },
+                {
+                    "action": "click",
+                    "selector": "button[aria-controls='search-modal']"
+                },
+                {
+                    "action": "assert_visible",
+                    "selector": "#search"
+                },
+                {
+                    "action": "fill",
+                    "selector": "#search",
+                    "value": "testpilot qa"
+                },
+                {
+                    "action": "assert_value",
+                    "selector": "#search",
+                    "expected": "testpilot qa"
+                }
+            ]
+        },
+        {
+            "id": "dashboard-theme-toggle",
+            "steps": [
+                {
+                    "action": "assert_visible",
+                    "selector": "label[for='light-switch']"
+                },
+                {
+                    "action": "assert_checked",
+                    "selector": "#light-switch"
+                },
+                {
+                    "action": "click",
+                    "selector": "label[for='light-switch']"
+                },
+                {
+                    "action": "assert_unchecked",
+                    "selector": "#light-switch"
+                },
+                {
+                    "action": "click",
+                    "selector": "label[for='light-switch']"
+                },
+                {
+                    "action": "assert_checked",
+                    "selector": "#light-switch"
+                }
+            ]
+        }
+    ]
 }

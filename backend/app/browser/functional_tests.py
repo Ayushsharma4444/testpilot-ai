@@ -522,6 +522,64 @@ async def execute_scenario_step(page, step):
 
     locator = page.locator(selector).first
 
+
+        # ----------------------------------------------
+    # ASSERT INPUT VALUE
+    # ----------------------------------------------
+
+    if action == "assert_value":
+
+        actual = await locator.input_value(
+            timeout=timeout
+        )
+
+        expected = str(step["expected"])
+
+        passed = actual == expected
+
+        return {
+            "action": action,
+            "status": "passed" if passed else "failed",
+            "selector": selector,
+            "expected": expected,
+            "actual": actual,
+        }
+
+  
+
+   
+    # ----------------------------------------------
+    # ASSERT CHECKED
+    # ----------------------------------------------
+
+    if action == "assert_checked":
+
+        passed = await locator.is_checked(
+            timeout=timeout
+        )
+
+        return {
+            "action": action,
+            "status": "passed" if passed else "failed",
+            "selector": selector,
+        }
+
+    # ----------------------------------------------
+    # ASSERT UNCHECKED
+    # ----------------------------------------------
+
+    if action == "assert_unchecked":
+
+        passed = not await locator.is_checked(
+            timeout=timeout
+        )
+
+        return {
+            "action": action,
+            "status": "passed" if passed else "failed",
+            "selector": selector,
+        }
+
     if action == "assert_visible":
 
         passed = (

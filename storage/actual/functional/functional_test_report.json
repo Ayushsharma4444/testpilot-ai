@@ -1,0 +1,942 @@
+{
+    "project": "TestPilot AI",
+    "generated_at": "2026-12-01T13:19:53.631745+00:00",
+    "target": {
+        "frame_id": "403:14",
+        "frame_name": "#1 - Dashboard",
+        "url": "https://mosaic.cruip.com/",
+        "final_url": "https://mosaic.cruip.com/",
+        "viewport": {
+            "width": 1520,
+            "height": 2506
+        },
+        "screenshot": "/Users/macbook/Documents/testpilot-ai/storage/actual/functional/screenshots/functional_403-14.png"
+    },
+    "summary": {
+        "overall_status": "passed",
+        "total_checks": 7,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "scenario_total": 2,
+        "scenario_passed": 2,
+        "scenario_failed": 0
+    },
+    "tests": [
+        {
+            "test_id": "page-load",
+            "test_type": "page_load",
+            "status": "passed",
+            "message": "Website loaded successfully.",
+            "details": {
+                "http_status": 200,
+                "url": "https://mosaic.cruip.com/"
+            },
+            "executed_at": "2026-12-01T13:19:52.435498+00:00"
+        },
+        {
+            "test_id": "body-rendered",
+            "test_type": "body_rendered",
+            "status": "passed",
+            "message": "Page body contains rendered content.",
+            "details": {
+                "text_length": 1971
+            },
+            "executed_at": "2026-12-01T13:19:52.442561+00:00"
+        },
+        {
+            "test_id": "page-title",
+            "test_type": "title_present",
+            "status": "passed",
+            "message": "Page title exists.",
+            "details": {
+                "title": "Vite App"
+            },
+            "executed_at": "2026-12-01T13:19:52.444220+00:00"
+        },
+        {
+            "test_id": "document-ready",
+            "test_type": "document_ready",
+            "status": "passed",
+            "message": "Document reached complete state.",
+            "details": {
+                "ready_state": "complete"
+            },
+            "executed_at": "2026-12-01T13:19:52.445238+00:00"
+        },
+        {
+            "test_id": "horizontal-overflow",
+            "test_type": "horizontal_overflow",
+            "status": "passed",
+            "message": "No significant horizontal overflow.",
+            "details": {
+                "scroll_width": 1520,
+                "viewport_width": 1520,
+                "overflow": 0
+            },
+            "executed_at": "2026-12-01T13:19:52.446492+00:00"
+        },
+        {
+            "test_id": "invalid-links",
+            "test_type": "invalid_links",
+            "status": "passed",
+            "message": "No invalid anchor href values found.",
+            "details": {
+                "total_links": 125
+            },
+            "executed_at": "2026-12-01T13:19:52.474513+00:00"
+        },
+        {
+            "test_id": "broken-images",
+            "test_type": "broken_images",
+            "status": "passed",
+            "message": "No broken loaded images detected.",
+            "details": {
+                "total_images": 6
+            },
+            "executed_at": "2026-12-01T13:19:52.481904+00:00"
+        }
+    ],
+    "scenarios": [
+        {
+            "scenario_id": "dashboard-search-modal",
+            "status": "passed",
+            "steps": [
+                {
+                    "action": "assert_visible",
+                    "status": "passed",
+                    "selector": "button[aria-controls='search-modal']"
+                },
+                {
+                    "action": "click",
+                    "status": "passed",
+                    "selector": "button[aria-controls='search-modal']"
+                },
+                {
+                    "action": "assert_visible",
+                    "status": "passed",
+                    "selector": "#search"
+                },
+                {
+                    "action": "fill",
+                    "status": "passed",
+                    "selector": "#search"
+                },
+                {
+                    "action": "assert_value",
+                    "status": "passed",
+                    "selector": "#search",
+                    "expected": "testpilot qa",
+                    "actual": "testpilot qa"
+                }
+            ]
+        },
+        {
+            "scenario_id": "dashboard-theme-toggle",
+            "status": "passed",
+            "steps": [
+                {
+                    "action": "assert_visible",
+                    "status": "passed",
+                    "selector": "label[for='light-switch']"
+                },
+                {
+                    "action": "assert_checked",
+                    "status": "passed",
+                    "selector": "#light-switch"
+                },
+                {
+                    "action": "click",
+                    "status": "passed",
+                    "selector": "label[for='light-switch']"
+                },
+                {
+                    "action": "assert_unchecked",
+                    "status": "passed",
+                    "selector": "#light-switch"
+                },
+                {
+                    "action": "click",
+                    "status": "passed",
+                    "selector": "label[for='light-switch']"
+                },
+                {
+                    "action": "assert_checked",
+                    "status": "passed",
+                    "selector": "#light-switch"
+                }
+            ]
+        }
+    ],
+    "page_inventory": {
+        "buttons": [
+            {
+                "text": "Close sidebar",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Expand / collapse sidebar",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Open sidebar",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Search",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "",
+                "aria_label": "Search",
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Notifications",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Need help?",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Acme Inc.",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Filter",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Clear",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Apply",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Jan 20, 2022 - Feb 09, 2022",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Add View",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Menu",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Menu",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Menu",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "$8.25K\nDirect",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "$27.7K\nIndirect",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "United States",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Italy",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Other",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Current",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Previous",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Having difficulties using the product",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Missing features I need",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Not satisfied about the quality of the product",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "The product doesn\u2019t look as advertised",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Other",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            },
+            {
+                "text": "Close",
+                "aria_label": null,
+                "title": "",
+                "disabled": false
+            }
+        ],
+        "links": [
+            {
+                "text": "",
+                "href": "/",
+                "target": ""
+            },
+            {
+                "text": "Dashboard",
+                "href": "#0",
+                "target": ""
+            },
+            {
+                "text": "Main",
+                "href": "/",
+                "target": ""
+            },
+            {
+                "text": "Analytics",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Fintech",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "E-Commerce",
+                "href": "#0",
+                "target": ""
+            },
+            {
+                "text": "Customers",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Orders",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Invoices",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Shop",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Shop 2",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Single Product",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Cart",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Cart 2",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Cart 3",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Pay",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Community",
+                "href": "#0",
+                "target": ""
+            },
+            {
+                "text": "Users - Tabs",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Users - Tiles",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Profile",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Feed",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Forum",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Forum - Post",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Meetups",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Meetups - Post",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Finance",
+                "href": "#0",
+                "target": ""
+            },
+            {
+                "text": "Cards",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Transactions",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Transaction Details",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Job Board",
+                "href": "#0",
+                "target": ""
+            },
+            {
+                "text": "Listing",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Job Post",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Company Profile",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Tasks",
+                "href": "#0",
+                "target": ""
+            },
+            {
+                "text": "Kanban",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "List",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Messages\n4",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Inbox",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Calendar",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Campaigns",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Settings",
+                "href": "#0",
+                "target": ""
+            },
+            {
+                "text": "My Account",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "My Notifications",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Connected Apps",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Plans",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Billing & Invoices",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Give Feedback",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Utility",
+                "href": "#0",
+                "target": ""
+            },
+            {
+                "text": "Changelog",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Roadmap",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "FAQs",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Empty State",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "404",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Authentication",
+                "href": "#0",
+                "target": ""
+            },
+            {
+                "text": "Sign in",
+                "href": "https://cruip.com/mosaic/ dark:hover:text-gray-200 transition duration-150 truncate",
+                "target": ""
+            },
+            {
+                "text": "Sign up",
+                "href": "https://cruip.com/mosaic/ dark:hover:text-gray-200 transition duration-150 truncate",
+                "target": ""
+            },
+            {
+                "text": "Reset Password",
+                "href": "https://cruip.com/mosaic/ hover:text-gray-700 dark:hover:text-gray-200 transition duration-150 truncate",
+                "target": ""
+            },
+            {
+                "text": "Onboarding",
+                "href": "#0",
+                "target": ""
+            },
+            {
+                "text": "Step 1",
+                "href": "https://cruip.com/mosaic/ hover:text-gray-700 dark:hover:text-gray-200 transition duration-150 truncate",
+                "target": ""
+            },
+            {
+                "text": "Step 2",
+                "href": "https://cruip.com/mosaic/ hover:text-gray-700 dark:hover:text-gray-200 transition duration-150 truncate",
+                "target": ""
+            },
+            {
+                "text": "Step 3",
+                "href": "https://cruip.com/mosaic/ hover:text-gray-700 dark:hover:text-gray-200 transition duration-150 truncate",
+                "target": ""
+            },
+            {
+                "text": "Step 4",
+                "href": "https://cruip.com/mosaic/ hover:text-gray-700 dark:hover:text-gray-200 transition duration-150 truncate",
+                "target": ""
+            },
+            {
+                "text": "Components",
+                "href": "#0",
+                "target": ""
+            },
+            {
+                "text": "Button",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Input Form",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Dropdown",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Alert & Banner",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Modal",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Pagination",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Tabs",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Breadcrumb",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Badge",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Avatar",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Tooltip",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Accordion",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Icons",
+                "href": "https://cruip.com/mosaic/",
+                "target": ""
+            },
+            {
+                "text": "Form Builder - 23 hours on-demand video",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Access Mosaic on mobile and TV",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Product Update - Q4 2024",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Master Digital Marketing Strategy course",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Dedicated forms for products",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Product Update - Q4 2024",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Messages - Conversation / \u2026 / Mike Mills",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Messages - Conversation / \u2026 / Eva Patrick",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "\ud83d\udce3 Edit your information in a swipe Sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim.Feb 12, 2024",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "\ud83d\udce3 Edit your information in a swipe Sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim.Feb 9, 2024",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "\ud83d\ude80Say goodbye to paper receipts! Sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim.Jan 24, 2024",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Documentation",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Support Site",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Contact us",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Settings",
+                "href": "/settings",
+                "target": ""
+            },
+            {
+                "text": "Sign Out",
+                "href": "/signin",
+                "target": ""
+            },
+            {
+                "text": "Option 1",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Option 2",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Remove",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Option 1",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Option 2",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Remove",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Option 1",
+                "href": "/#0",
+                "target": ""
+            },
+            {
+                "text": "Option 2",
+                "href": "/#0",
+                "target": ""
+            }
+        ],
+        "inputs": [
+            {
+                "tag": "input",
+                "type": "search",
+                "name": "",
+                "id": "search",
+                "placeholder": "Search Anything\u2026",
+                "aria_label": null
+            },
+            {
+                "tag": "input",
+                "type": "checkbox",
+                "name": "light-switch",
+                "id": "light-switch",
+                "placeholder": "",
+                "aria_label": null
+            },
+            {
+                "tag": "input",
+                "type": "checkbox",
+                "name": "",
+                "id": "",
+                "placeholder": "",
+                "aria_label": null
+            },
+            {
+                "tag": "input",
+                "type": "checkbox",
+                "name": "",
+                "id": "",
+                "placeholder": "",
+                "aria_label": null
+            },
+            {
+                "tag": "input",
+                "type": "checkbox",
+                "name": "",
+                "id": "",
+                "placeholder": "",
+                "aria_label": null
+            },
+            {
+                "tag": "input",
+                "type": "checkbox",
+                "name": "",
+                "id": "",
+                "placeholder": "",
+                "aria_label": null
+            },
+            {
+                "tag": "input",
+                "type": "checkbox",
+                "name": "",
+                "id": "",
+                "placeholder": "",
+                "aria_label": null
+            },
+            {
+                "tag": "input",
+                "type": "checkbox",
+                "name": "",
+                "id": "",
+                "placeholder": "",
+                "aria_label": null
+            }
+        ],
+        "forms": [
+            {
+                "action": "https://mosaic.cruip.com/",
+                "method": "get",
+                "fields": 1
+            }
+        ]
+    },
+    "diagnostics": {
+        "console_errors": [],
+        "page_errors": [],
+        "request_failures": [],
+        "http_errors": []
+    }
+}
