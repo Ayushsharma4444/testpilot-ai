@@ -20,40 +20,138 @@ async def analyze_structured():
 
     metrics = pair.get("metrics", {})
 
-    prompt = f"""
-You are TestPilot AI, an expert visual QA engineer.
+    prompt = prompt = f"""
+You are TestPilot AI, an expert visual regression
+and software QA engineer.
 
 Analyze the two attached screenshots.
 
-Image 1: Figma reference design.
-Image 2: Actual website screenshot.
+IMAGE 1:
+Figma reference design.
 
-Comparison metrics:
+IMAGE 2:
+Actual deployed website screenshot.
+
+OpenCV comparison metrics:
+
 {json.dumps(metrics, indent=2)}
 
-Your task:
+YOUR RESPONSIBILITIES:
 
-1. Determine whether both screenshots represent the same page.
-2. Identify the page type in each screenshot.
-3. Classify the result as:
-   - match
-   - page_mismatch
-   - uncertain
+1. Identify whether both screenshots represent
+   the same application and page.
 
-IMPORTANT RULES:
+2. Identify actual UI design defects.
 
-- If the screenshots represent completely different pages or applications,
-  classify the result as page_mismatch.
-- Do not report every visual difference as an individual UI bug.
-- When page_mismatch is detected, use an empty findings list.
-- If the pages match, identify specific visual defects.
-- Do not invent missing elements or measurements.
-- Only provide bounding boxes when their locations can be estimated
-  reliably from the screenshots.
-- Use a confidence score between 0 and 1.
-- Set requires_human_review to true when the result is uncertain.
+3. Distinguish visual defects from dynamic content.
 
-Return only data matching the requested structured schema.
+4. Generate structured findings.
+
+PAGE MATCHING RULES:
+
+- Same application and same page purpose means MATCH.
+- Different applications or unrelated page purposes
+  mean PAGE_MISMATCH.
+- Different dates or numerical values alone do not
+  indicate a page mismatch.
+
+DYNAMIC CONTENT RULES:
+
+Dashboard data may change over time.
+
+Examples:
+- Dates
+- Sales numbers
+- Revenue
+- Orders
+- User counts
+- Chart values
+- Timestamps
+
+Do not classify these differences as confirmed
+visual bugs unless the expected content is specified.
+
+For dynamic differences:
+
+finding_type = dynamic_content
+is_bug = false
+severity = info
+
+VISUAL BUG DETECTION:
+
+Identify:
+
+- Incorrect spacing
+- Incorrect alignment
+- Wrong typography
+- Color mismatch
+- Missing UI elements
+- Extra UI elements
+- Incorrect component dimensions
+- Broken chart layouts
+- Incorrect borders and shadows
+- Responsive layout defects
+
+CLASSIFICATION:
+
+visual_defect:
+A difference in actual visual implementation.
+
+content_mismatch:
+Static content differs from the reference.
+
+dynamic_content:
+Data changes naturally between screenshots.
+
+observation:
+A difference that needs additional investigation.
+
+BUG VALIDATION:
+
+- Do not invent defects.
+- Do not report tiny rendering differences as bugs.
+- Do not consider every OpenCV difference region a bug.
+- Group related issues where appropriate.
+- Keep confidence between 0 and 1.
+- Use lowercase category and severity values.
+
+BOUNDING BOX:
+
+Use coordinates relative to the original screenshot.
+
+Only provide a bounding box when you can reliably
+identify the defect location.
+
+EXPECTED AND ACTUAL:
+
+For every finding, provide explicit expected and
+actual observations.
+
+RECOMMENDATION:
+
+Provide an actionable recommendation.
+
+PAGE MISMATCH:
+
+If the screenshots represent different applications,
+return page_mismatch and an empty findings list.
+
+HUMAN REVIEW:
+
+Set requires_human_review to true when the finding
+cannot be confidently validated.
+
+STRICT STRUCTURED OUTPUT RULES:
+
+- Every schema field is mandatory.
+- Never omit any field.
+- If bounding_box cannot be identified reliably,
+  return bounding_box as null.
+- If there are no findings, return findings as [].
+- Always provide requires_human_review as true or false.
+- Do not return additional properties.
+
+Return structured data matching the supplied schema.
 """
 
     async with CopilotClient(mode="coding-agent") as client:

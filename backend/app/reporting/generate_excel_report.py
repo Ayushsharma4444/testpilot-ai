@@ -1,4 +1,5 @@
 import json
+
 from pathlib import Path
 from datetime import datetime
 
@@ -12,14 +13,18 @@ import xlsxwriter
 BACKEND_DIR = Path(__file__).resolve().parents[2]
 PROJECT_DIR = BACKEND_DIR.parent
 
-STORAGE_DIR = PROJECT_DIR / "storage"
+STORAGE = PROJECT_DIR / "storage"
 
-FIGMA_MANIFEST = STORAGE_DIR / "figma/export_manifest.json"
-ACTUAL_MANIFEST = STORAGE_DIR / "actual/capture_manifest.json"
-COMPARISON_REPORT = STORAGE_DIR / "diff/comparison_report.json"
-AI_REPORT = STORAGE_DIR / "diff/ai_analysis/structured_vision_analysis.json"
+PROCESSED_REPORT = (
+    STORAGE / "diff/ai_analysis/processed_findings.json"
+)
 
-OUTPUT_DIR = STORAGE_DIR / "reports"
+COMPARISON_REPORT = (
+    STORAGE / "diff/comparison_report.json"
+)
+
+OUTPUT_DIR = STORAGE / "reports"
+
 OUTPUT_FILE = OUTPUT_DIR / "TestPilot_QA_Report.xlsx"
 
 
@@ -27,53 +32,24 @@ OUTPUT_FILE = OUTPUT_DIR / "TestPilot_QA_Report.xlsx"
 # HELPERS
 # --------------------------------------------------
 
-def load_json(path: Path):
+def load_json(path):
 
     if not path.exists():
         raise FileNotFoundError(f"File not found: {path}")
 
-    with open(path, "r", encoding="utf-8") as file:
+    with open(path, encoding="utf-8") as file:
         return json.load(file)
 
 
-def get_frame_id(item):
+def get_comparison_items(report):
 
-    value = item.get("frame_id") or item.get("node_id")
+    for key in ("results", "frames", "comparisons"):
 
-    return str(value) if value is not None else None
+        value = report.get(key)
 
+        if isinstance(value, list):
+            return value
 
-def resolve_file_path(value):
-
-    if not value:
-        return ""
-
-    path = Path(value)
-
-    if path.is_absolute():
-        return str(path)
-
-    return str(PROJECT_DIR / path)
-
-
-def find_comparison_items(report):
-
-    # Support common comparison-report structures.
-    possible_keys = [
-        "results",
-        "frames",
-        "comparisons",
-        "frame_results",
-    ]
-
-    for key in possible_keys:
-
-        items = report.get(key)
-
-        if isinstance(items, list):
-            return items
-
-    # Fallback: find a list containing frame comparison records.
     for value in report.values():
 
         if (
@@ -84,420 +60,337 @@ def find_comparison_items(report):
         ):
             return value
 
-    raise ValueError(
-        "Could not find frame comparison records in comparison_report.json"
-    )
+    return []
 
 
-def get_number(item, *keys):
+def safe_value(value):
 
-    for key in keys:
+    if value is None:
+        return ""
 
-        value = item.get(key)
+    if isinstance(value, (dict, list)):
+        return json.dumps(value)
 
-        if isinstance(value, (int, float)):
-            return value
-
-    return None
+    return value
 
 
 # --------------------------------------------------
-# LOAD SOURCE DATA
+# FORMATS
 # --------------------------------------------------
 
-def load_source_data():
-
-    figma_data = load_json(FIGMA_MANIFEST)
-    actual_data = load_json(ACTUAL_MANIFEST)
-    comparison_data = load_json(COMPARISON_REPORT)
-    ai_data = load_json(AI_REPORT)
-
-    figma_frames = figma_data.get("frames", [])
-    actual_frames = actual_data.get("frames", [])
-
-    comparisons = find_comparison_items(comparison_data)
-
-    # Support the actual JSON structure and previous schema.
-    analysis = ai_data.get("analysis", ai_data)
-
-    ai_frame_id = str(ai_data.get("frame_id", ""))
-
-    figma_map = {
-        get_frame_id(frame): frame
-        for frame in figma_frames
-        if get_frame_id(frame)
-    }
-
-    actual_map = {
-        get_frame_id(frame): frame
-        for frame in actual_frames
-        if get_frame_id(frame)
-    }
-
-    comparison_map = {
-        get_frame_id(item): item
-        for item in comparisons
-        if get_frame_id(item)
-    }
+def create_formats(workbook):
 
     return {
-        "figma": figma_data,
-        "actual": actual_data,
-        "comparison": comparison_data,
-        "comparisons": comparisons,
-        "figma_map": figma_map,
-        "actual_map": actual_map,
-        "comparison_map": comparison_map,
-        "analysis": analysis,
-        "ai_frame_id": ai_frame_id,
-        "ai_data": ai_data,
+        "title": workbook.add_format({
+            "bold": True,
+            "font_size": 20,
+            "font_color": "white",
+            "bg_color": "#0F172A",
+            "align": "center",
+            "valign": "vcenter",
+        }),
+
+        "header": workbook.add_format({
+            "bold": True,
+            "font_color": "white",
+            "bg_color": "#334155",
+            "border": 1,
+            "text_wrap": True,
+            "valign": "vcenter",
+        }),
+
+        "cell": workbook.add_format({
+            "border": 1,
+            "text_wrap": True,
+            "valign": "top",
+        }),
+
+        "metric": workbook.add_format({
+            "bold": True,
+            "bg_color": "#E2E8F0",
+            "border": 1,
+        }),
+
+        "number": workbook.add_format({
+            "border": 1,
+            "num_format": "0.00",
+        }),
     }
 
 
 # --------------------------------------------------
-# FRAME COMPARISON DATA
+# GENERIC SHEET WRITER
 # --------------------------------------------------
 
-def build_frame_rows(data):
-
-    rows = []
-
-    analysis = data["analysis"]
-    ai_frame_id = data["ai_frame_id"]
-
-    for comparison in data["comparisons"]:
-
-        frame_id = get_frame_id(comparison)
-
-        figma = data["figma_map"].get(frame_id, {})
-        actual = data["actual_map"].get(frame_id, {})
-
-        is_ai_analyzed = (
-            bool(ai_frame_id)
-            and frame_id == ai_frame_id
-        )
-
-        ai_verdict = (
-            analysis.get("result")
-            or analysis.get("page_verdict")
-            or "unknown"
-        ) if is_ai_analyzed else "Not Analyzed"
-
-        viewport = actual.get("viewport", {})
-
-        rows.append([
-            frame_id,
-            comparison.get("frame_name")
-            or actual.get("frame_name")
-            or figma.get("name", ""),
-
-            figma.get("page", ""),
-
-            actual.get("url", ""),
-
-            viewport.get("width", figma.get("width", "")),
-            viewport.get("height", figma.get("height", "")),
-
-            comparison.get("status", ""),
-
-            get_number(
-                comparison,
-                "pixel_difference_percentage",
-                "pixel_difference"
-            ),
-
-            get_number(
-                comparison,
-                "ssim_score",
-                "ssim"
-            ),
-
-            comparison.get("difference_regions_count", 0),
-
-            "Analyzed" if is_ai_analyzed else "Not Analyzed",
-
-            ai_verdict,
-
-            analysis.get("confidence", "")
-            if is_ai_analyzed else "",
-
-            analysis.get("requires_human_review", "")
-            if is_ai_analyzed else "",
-        ])
-
-    return rows
-
-
-# --------------------------------------------------
-# FINDINGS
-# --------------------------------------------------
-
-def build_finding_rows(data):
-
-    analysis = data["analysis"]
-
-    findings = analysis.get("findings", [])
-
-    rows = []
-
-    for finding in findings:
-
-        bbox = finding.get("bounding_box") or {}
-
-        rows.append([
-            data["ai_frame_id"],
-            finding.get("category", ""),
-            finding.get("severity", ""),
-            finding.get("title", ""),
-            finding.get("description", ""),
-            finding.get("expected", ""),
-            finding.get("actual", ""),
-            finding.get("recommendation", ""),
-            finding.get("confidence", ""),
-            bbox.get("x", ""),
-            bbox.get("y", ""),
-            bbox.get("width", ""),
-            bbox.get("height", ""),
-        ])
-
-    if not rows:
-
-        rows.append([
-            data["ai_frame_id"],
-            "Page-level result",
-            "",
-            "No individual UI findings",
-            analysis.get("summary", ""),
-            "",
-            "",
-            "Review page pairing if this was not an intentional mismatch.",
-            analysis.get("confidence", ""),
-            "",
-            "",
-            "",
-            "",
-        ])
-
-    return rows
-
-
-# --------------------------------------------------
-# EVIDENCE
-# --------------------------------------------------
-
-def build_evidence_rows(data):
-
-    rows = []
-
-    for comparison in data["comparisons"]:
-
-        frame_id = get_frame_id(comparison)
-
-        figma = data["figma_map"].get(frame_id, {})
-        actual = data["actual_map"].get(frame_id, {})
-
-        files = comparison.get("files", {})
-
-        rows.append([
-            frame_id,
-
-            resolve_file_path(figma.get("file_path")),
-
-            resolve_file_path(actual.get("screenshot_path")),
-
-            resolve_file_path(files.get("heatmap")),
-
-            resolve_file_path(files.get("overlay")),
-
-            resolve_file_path(files.get("comparison")),
-        ])
-
-    return rows
-
-
-# --------------------------------------------------
-# WORKSHEET WRITER
-# --------------------------------------------------
-
-def write_data_sheet(
+def write_sheet(
     workbook,
+    formats,
     name,
     headers,
     rows,
-    column_widths=None,
+    widths=None,
 ):
 
-    worksheet = workbook.add_worksheet(name)
+    sheet = workbook.add_worksheet(name)
 
-    header_format = workbook.add_format({
-        "bold": True,
-        "font_color": "white",
-        "bg_color": "#1E293B",
-        "border": 1,
-        "text_wrap": True,
-        "valign": "vcenter",
-    })
-
-    cell_format = workbook.add_format({
-        "text_wrap": True,
-        "valign": "top",
-        "border": 1,
-    })
-
-    worksheet.freeze_panes(1, 0)
-    worksheet.set_row(0, 32)
+    sheet.freeze_panes(1, 0)
+    sheet.set_row(0, 32)
 
     for col, header in enumerate(headers):
-        worksheet.write(0, col, header, header_format)
+        sheet.write_string(
+            0, col, header, formats["header"]
+        )
 
     for row_index, row in enumerate(rows, start=1):
 
-        worksheet.set_row(row_index, 42)
+        sheet.set_row(row_index, 48)
 
         for col_index, value in enumerate(row):
 
             if value is None:
-                worksheet.write_blank(
-                    row_index, col_index, None, cell_format
+
+                sheet.write_blank(
+                    row_index,
+                    col_index,
+                    None,
+                    formats["cell"],
                 )
 
             elif isinstance(value, bool):
-                worksheet.write_boolean(
-                    row_index, col_index, value, cell_format
+
+                sheet.write_boolean(
+                    row_index,
+                    col_index,
+                    value,
+                    formats["cell"],
                 )
 
             elif isinstance(value, (int, float)):
-                worksheet.write_number(
-                    row_index, col_index, value, cell_format
+
+                sheet.write_number(
+                    row_index,
+                    col_index,
+                    value,
+                    formats["cell"],
                 )
 
             else:
-                worksheet.write(
-                    row_index, col_index, str(value), cell_format
+
+                # Write strings explicitly to avoid treating
+                # AI-generated content as Excel formulas.
+                sheet.write_string(
+                    row_index,
+                    col_index,
+                    str(value)[:32000],
+                    formats["cell"],
                 )
 
     if rows:
-        worksheet.autofilter(
-            0, 0, len(rows), len(headers) - 1
+
+        sheet.autofilter(
+            0,
+            0,
+            len(rows),
+            len(headers) - 1,
         )
 
-    if column_widths:
-        for index, width in enumerate(column_widths):
-            worksheet.set_column(index, index, width)
+    if widths:
 
-    return worksheet
+        for index, width in enumerate(widths):
+            sheet.set_column(index, index, width)
+
+    return sheet
 
 
 # --------------------------------------------------
-# SUMMARY SHEET
+# FINDING ROWS
 # --------------------------------------------------
 
-def create_summary_sheet(workbook, data):
+def build_finding_rows(findings):
+
+    rows = []
+
+    for item in findings:
+
+        box = item.get("bounding_box") or {}
+
+        occurrences = item.get("occurrences", [])
+
+        rows.append([
+            item.get("frame_id"),
+            item.get("frame_name"),
+            item.get("title"),
+            item.get("finding_type"),
+            item.get("category"),
+            item.get("severity"),
+            item.get("description"),
+            item.get("expected"),
+            item.get("actual"),
+            item.get("recommendation"),
+            item.get("confidence"),
+            item.get("classification_status"),
+            len(occurrences),
+            box.get("x"),
+            box.get("y"),
+            box.get("width"),
+            box.get("height"),
+            item.get("requires_human_review"),
+        ])
+
+    return rows
+
+
+# --------------------------------------------------
+# FRAME COMPARISON ROWS
+# --------------------------------------------------
+
+def build_comparison_rows(comparisons, processed):
+
+    rows = []
+
+    analyzed_frame_id = str(
+        processed.get("frame_id", "")
+    )
+
+    page_verdict = processed.get("page_verdict", "")
+
+    for item in comparisons:
+
+        frame_id = str(item.get("frame_id", ""))
+
+        dimensions = item.get("dimensions") or {}
+
+        rows.append([
+            frame_id,
+            item.get("frame_name"),
+            item.get("status"),
+            dimensions.get("width"),
+            dimensions.get("height"),
+            item.get("pixel_difference_percentage"),
+            item.get("ssim_score"),
+            item.get("difference_regions_count"),
+            "Analyzed" if frame_id == analyzed_frame_id else "Not Analyzed",
+            page_verdict if frame_id == analyzed_frame_id else "Not Analyzed",
+        ])
+
+    return rows
+
+
+# --------------------------------------------------
+# EVIDENCE ROWS
+# --------------------------------------------------
+
+def build_evidence_rows(processed, comparisons):
+
+    comparison_map = {
+        str(item.get("frame_id")): item
+        for item in comparisons
+    }
+
+    rows = []
+
+    groups = [
+        ("AI Bug Candidate", processed.get("confirmed_bugs", [])),
+        ("Observation", processed.get("observations", [])),
+        ("Needs Review", processed.get("needs_review", [])),
+    ]
+
+    for group_name, findings in groups:
+
+        for finding in findings:
+
+            frame_id = str(finding.get("frame_id", ""))
+
+            comparison = comparison_map.get(frame_id, {})
+
+            files = comparison.get("files") or {}
+
+            box = finding.get("bounding_box") or {}
+
+            rows.append([
+                group_name,
+                frame_id,
+                finding.get("title"),
+                finding.get("severity"),
+                box.get("x"),
+                box.get("y"),
+                box.get("width"),
+                box.get("height"),
+                finding.get("figma_screenshot"),
+                finding.get("actual_screenshot"),
+                files.get("heatmap"),
+                files.get("overlay"),
+                files.get("comparison"),
+            ])
+
+    return rows
+
+
+# --------------------------------------------------
+# SUMMARY
+# --------------------------------------------------
+
+def create_summary_sheet(
+    workbook,
+    formats,
+    processed,
+    comparisons,
+):
 
     sheet = workbook.add_worksheet("Summary")
-
-    title_format = workbook.add_format({
-        "bold": True,
-        "font_size": 20,
-        "font_color": "white",
-        "bg_color": "#0F172A",
-        "align": "center",
-        "valign": "vcenter",
-    })
-
-    header_format = workbook.add_format({
-        "bold": True,
-        "bg_color": "#E2E8F0",
-        "border": 1,
-    })
-
-    value_format = workbook.add_format({
-        "border": 1,
-        "text_wrap": True,
-    })
 
     sheet.merge_range(
         "A1:D2",
         "TestPilot AI - Visual QA Report",
-        title_format,
+        formats["title"],
     )
 
-    sheet.set_row(0, 30)
-    sheet.set_column("A:A", 32)
-    sheet.set_column("B:B", 25)
-    sheet.set_column("C:D", 22)
+    sheet.set_column("A:A", 34)
+    sheet.set_column("B:B", 26)
 
-    comparisons = data["comparisons"]
-    analysis = data["analysis"]
+    statistics = processed.get("statistics", {})
+    metrics = processed.get("metrics", {})
 
-    pixel_values = [
-        get_number(item, "pixel_difference_percentage", "pixel_difference")
-        for item in comparisons
+    summary = [
+        ("Project", processed.get("project")),
+        ("Generated At", datetime.now().isoformat()),
+        ("Frame ID", processed.get("frame_id")),
+        ("Page Verdict", processed.get("page_verdict")),
+        ("Total Compared Frames", len(comparisons)),
+        ("Pixel Difference (%)", metrics.get("pixel_difference")),
+        ("SSIM", metrics.get("ssim")),
+        ("Raw AI Findings", statistics.get("raw_findings", 0)),
+        ("AI Bug Candidates", statistics.get("confirmed_bugs", 0)),
+        ("Observations", statistics.get("observations", 0)),
+        ("Needs Review", statistics.get("needs_review", 0)),
+        ("Duplicates Removed", statistics.get("duplicates_removed", 0)),
+        ("AI Summary", processed.get("summary")),
     ]
 
-    ssim_values = [
-        get_number(item, "ssim_score", "ssim")
-        for item in comparisons
-    ]
+    sheet.write("A4", "Metric", formats["header"])
+    sheet.write("B4", "Value", formats["header"])
 
-    pixel_values = [v for v in pixel_values if v is not None]
-    ssim_values = [v for v in ssim_values if v is not None]
+    for index, (label, value) in enumerate(summary, start=4):
 
-    avg_pixel = (
-        sum(pixel_values) / len(pixel_values)
-        if pixel_values else 0
-    )
+        sheet.write(index, 0, label, formats["metric"])
 
-    avg_ssim = (
-        sum(ssim_values) / len(ssim_values)
-        if ssim_values else 0
-    )
+        if isinstance(value, (int, float)) and not isinstance(value, bool):
 
-    ai_reviewed = 1 if data["ai_frame_id"] else 0
+            sheet.write_number(
+                index,
+                1,
+                value,
+                formats["number"],
+            )
 
-    result = (
-        analysis.get("result")
-        or analysis.get("page_verdict")
-        or "Not Available"
-    )
-
-    summary_rows = [
-        ["Project", "TestPilot AI"],
-        ["Generated At", datetime.now().strftime("%Y-%m-%d %H:%M:%S")],
-
-        ["Total Figma Frames", data["figma"].get("total_frames", len(data["figma_map"]))],
-        ["Total Actual Screenshots", data["actual"].get("total_frames", len(data["actual_map"]))],
-        ["Total Compared Frames", len(comparisons)],
-
-        ["Average Pixel Difference (%)", round(avg_pixel, 2)],
-        ["Average SSIM", round(avg_ssim, 4)],
-
-        ["AI Reviewed Frames", ai_reviewed],
-        ["AI Not Analyzed Frames", max(0, len(comparisons) - ai_reviewed)],
-
-        ["AI Verdict", result],
-        ["Figma Page Type", analysis.get("figma_page_type", analysis.get("reference_page_type", ""))],
-        ["Actual Page Type", analysis.get("actual_page_type", "")],
-
-        ["AI Confidence", analysis.get("confidence", "")],
-        ["Individual Findings", len(analysis.get("findings", []))],
-        ["Human Review Required", analysis.get("requires_human_review", False)],
-        ["AI Summary", analysis.get("summary", "")],
-    ]
-
-    sheet.write("A4", "Metric", header_format)
-    sheet.write("B4", "Value", header_format)
-
-    for index, (label, value) in enumerate(summary_rows, start=4):
-
-        sheet.write(index, 0, label, value_format)
-
-        if isinstance(value, bool):
-            sheet.write_boolean(index, 1, value, value_format)
-        elif isinstance(value, (int, float)):
-            sheet.write_number(index, 1, value, value_format)
         else:
-            sheet.write(index, 1, str(value), value_format)
+
+            sheet.write(
+                index,
+                1,
+                str(safe_value(value)),
+                formats["cell"],
+            )
 
     sheet.freeze_panes(4, 0)
 
@@ -508,98 +401,191 @@ def create_summary_sheet(workbook, data):
 
 def generate_report():
 
-    print("Loading TestPilot data...")
+    print("\n========== TESTPILOT EXCEL REPORT ==========\n")
 
-    data = load_source_data()
+    processed = load_json(PROCESSED_REPORT)
 
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    comparison_report = load_json(COMPARISON_REPORT)
 
-    frame_headers = [
-        "Frame ID",
-        "Frame Name",
-        "Figma Page",
-        "Website URL",
-        "Width",
-        "Height",
-        "Comparison Status",
-        "Pixel Difference (%)",
-        "SSIM",
-        "Difference Regions",
-        "AI Review Status",
-        "AI Verdict",
-        "AI Confidence",
-        "Human Review",
-    ]
+    comparisons = get_comparison_items(comparison_report)
 
-    finding_headers = [
-        "Frame ID",
-        "Category",
-        "Severity",
-        "Title",
-        "Description",
-        "Expected",
-        "Actual",
-        "Recommendation",
-        "Confidence",
-        "X",
-        "Y",
-        "Width",
-        "Height",
-    ]
+    OUTPUT_DIR.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
 
-    evidence_headers = [
-        "Frame ID",
-        "Figma Screenshot",
-        "Actual Screenshot",
-        "Difference Heatmap",
-        "Overlay",
-        "Side-by-Side Comparison",
-    ]
-
-    frame_rows = build_frame_rows(data)
-    finding_rows = build_finding_rows(data)
-    evidence_rows = build_evidence_rows(data)
-
-    print("Creating Excel workbook...")
-
-    workbook = xlsxwriter.Workbook(str(OUTPUT_FILE))
+    workbook = xlsxwriter.Workbook(
+        str(OUTPUT_FILE)
+    )
 
     try:
 
-        create_summary_sheet(workbook, data)
+        formats = create_formats(workbook)
 
-        write_data_sheet(
+        # 1. Summary
+        create_summary_sheet(
             workbook,
+            formats,
+            processed,
+            comparisons,
+        )
+
+        # 2. AI Bug Candidates
+        write_sheet(
+            workbook,
+            formats,
+            "AI Bug Candidates",
+            [
+                "Frame ID",
+                "Frame Name",
+                "Title",
+                "Finding Type",
+                "Category",
+                "Severity",
+                "Description",
+                "Expected",
+                "Actual",
+                "Recommendation",
+                "Confidence",
+                "AI Classification",
+                "Occurrences",
+                "X",
+                "Y",
+                "Width",
+                "Height",
+                "Human Review",
+            ],
+            build_finding_rows(
+                processed.get("confirmed_bugs", [])
+            ),
+            [16, 25, 32, 22, 20, 14, 50, 40, 40, 45, 14, 22, 14, 10, 10, 10, 10, 16],
+        )
+
+        # 3. Observations
+        write_sheet(
+            workbook,
+            formats,
+            "Observations",
+            [
+                "Frame ID",
+                "Frame Name",
+                "Title",
+                "Finding Type",
+                "Category",
+                "Severity",
+                "Description",
+                "Expected",
+                "Actual",
+                "Recommendation",
+                "Confidence",
+                "Classification",
+                "Occurrences",
+                "X",
+                "Y",
+                "Width",
+                "Height",
+                "Human Review",
+            ],
+            build_finding_rows(
+                processed.get("observations", [])
+            ),
+            [16, 25, 32, 22, 20, 14, 50, 40, 40, 45, 14, 22, 14, 10, 10, 10, 10, 16],
+        )
+
+        # 4. Needs Review
+        write_sheet(
+            workbook,
+            formats,
+            "Needs Review",
+            [
+                "Frame ID",
+                "Frame Name",
+                "Title",
+                "Finding Type",
+                "Category",
+                "Severity",
+                "Description",
+                "Expected",
+                "Actual",
+                "Recommendation",
+                "Confidence",
+                "Classification",
+                "Occurrences",
+                "X",
+                "Y",
+                "Width",
+                "Height",
+                "Human Review",
+            ],
+            build_finding_rows(
+                processed.get("needs_review", [])
+            ),
+            [16, 25, 32, 22, 20, 14, 50, 40, 40, 45, 14, 22, 14, 10, 10, 10, 10, 16],
+        )
+
+        # 5. Frame Comparisons
+        write_sheet(
+            workbook,
+            formats,
             "Frame Comparisons",
-            frame_headers,
-            frame_rows,
-            [16, 28, 25, 45, 12, 12, 20, 20, 12, 18, 18, 20, 16, 18],
+            [
+                "Frame ID",
+                "Frame Name",
+                "Status",
+                "Width",
+                "Height",
+                "Pixel Difference (%)",
+                "SSIM",
+                "Difference Regions",
+                "AI Review Status",
+                "AI Verdict",
+            ],
+            build_comparison_rows(
+                comparisons,
+                processed,
+            ),
+            [16, 30, 18, 12, 12, 22, 14, 20, 20, 20],
         )
 
-        write_data_sheet(
+        # 6. Evidence
+        write_sheet(
             workbook,
-            "AI Findings",
-            finding_headers,
-            finding_rows,
-            [16, 20, 14, 30, 55, 35, 35, 45, 14, 10, 10, 10, 10],
-        )
-
-        write_data_sheet(
-            workbook,
+            formats,
             "Evidence",
-            evidence_headers,
-            evidence_rows,
-            [18, 55, 55, 55, 55, 55],
+            [
+                "Finding Type",
+                "Frame ID",
+                "Finding",
+                "Severity",
+                "X",
+                "Y",
+                "Width",
+                "Height",
+                "Figma Screenshot",
+                "Actual Screenshot",
+                "Heatmap",
+                "Overlay",
+                "Comparison Image",
+            ],
+            build_evidence_rows(
+                processed,
+                comparisons,
+            ),
+            [22, 16, 35, 14, 10, 10, 10, 10, 65, 65, 65, 65, 65],
         )
 
     finally:
+
         workbook.close()
 
-    print("\nEXCEL REPORT GENERATED")
-    print(f"File: {OUTPUT_FILE}")
-    print(f"Compared Frames: {len(frame_rows)}")
-    print(f"AI Findings: {len(data['analysis'].get('findings', []))}")
-    print(f"AI Reviewed Frames: {1 if data['ai_frame_id'] else 0}")
+    print("\nEXCEL REPORT GENERATED SUCCESSFULLY")
+
+    print("AI Bug Candidates:", len(processed.get("confirmed_bugs", [])))
+    print("Observations:", len(processed.get("observations", [])))
+    print("Needs Review:", len(processed.get("needs_review", [])))
+    print("Compared Frames:", len(comparisons))
+
+    print("\nReport:", OUTPUT_FILE)
 
 
 if __name__ == "__main__":

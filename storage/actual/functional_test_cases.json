@@ -1,0 +1,40 @@
+{
+    "frame_id": "403:14",
+    "navigation_timeout_ms": 45000,
+    "settle_ms": 1500,
+    "max_elements": 100,
+
+    "checks": [
+        {
+            "id": "page-load",
+            "type": "page_load"
+        },
+        {
+            "id": "body-rendered",
+            "type": "body_rendered"
+        },
+        {
+            "id": "page-title",
+            "type": "title_present"
+        },
+        {
+            "id": "document-ready",
+            "type": "document_ready"
+        },
+        {
+            "id": "horizontal-overflow",
+            "type": "horizontal_overflow",
+            "tolerance_px": 3
+        },
+        {
+            "id": "invalid-links",
+            "type": "invalid_links"
+        },
+        {
+            "id": "broken-images",
+            "type": "broken_images"
+        }
+    ],
+
+    "scenarios": []
+}
