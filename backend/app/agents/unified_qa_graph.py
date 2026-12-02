@@ -6,8 +6,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import TypedDict
 from uuid import uuid4
+import shutil
 
 from langgraph.graph import StateGraph, START, END
+from app.services.database_persistence import (
+    persist_unified_qa_summary,
+)
 
 
 # --------------------------------------------------
@@ -82,6 +86,51 @@ class UnifiedQAState(TypedDict, total=False):
     pipeline_status: str
     summary_path: str
 
+    database_persistence_status: str
+    database_persistence_output: str
+    database_test_run_id: str
+
+def archive_previous_artifacts(run_id: str):
+
+    archive_dir = (
+        STORAGE_DIR
+        / "reports"
+        / "archive"
+        / run_id
+    )
+
+    artifacts = [
+        COMPARISON_FILE,
+        AI_REPORT_FILE,
+        PROCESSED_REPORT_FILE,
+        FUNCTIONAL_REPORT_FILE,
+        SUMMARY_FILE,
+        STORAGE_DIR / "actual/capture_manifest.json",
+        STORAGE_DIR / "reports/TestPilot_QA_Report.xlsx",
+    ]
+
+    for source in artifacts:
+
+        if not source.exists():
+            continue
+
+        relative_path = source.relative_to(STORAGE_DIR)
+
+        destination = archive_dir / relative_path
+
+        destination.parent.mkdir(
+            parents=True,
+            exist_ok=True,
+        )
+
+        shutil.move(
+            str(source),
+            str(destination),
+        )
+
+        print(
+            f"Archived previous artifact: {relative_path}"
+        )
 
 # --------------------------------------------------
 # MODULE EXECUTOR
@@ -318,20 +367,28 @@ def load_json_if_exists(path: Path):
 
 def finalize_node(state: UnifiedQAState):
 
-    comparison = load_json_if_exists(
-        COMPARISON_FILE
+    comparison = (
+        load_json_if_exists(COMPARISON_FILE)
+        if state.get("compare_status") == "success"
+        else {}
+    ) 
+
+    ai_report = (
+        load_json_if_exists(AI_REPORT_FILE)
+        if state.get("visual_analysis_status") == "success"
+        else {}
     )
 
-    ai_report = load_json_if_exists(
-        AI_REPORT_FILE
+    findings = (
+        load_json_if_exists(PROCESSED_REPORT_FILE)
+        if state.get("finding_processor_status") == "success"
+        else {}
     )
 
-    findings = load_json_if_exists(
-        PROCESSED_REPORT_FILE
-    )
-
-    functional = load_json_if_exists(
-        FUNCTIONAL_REPORT_FILE
+    functional = (
+        load_json_if_exists(FUNCTIONAL_REPORT_FILE)
+        if state.get("functional_tests_status") == "success"
+        else {}
     )
 
     analysis = ai_report.get("analysis", {})
@@ -538,6 +595,61 @@ def finalize_node(state: UnifiedQAState):
     }
 
 
+
+async def persist_results_node(state: UnifiedQAState):
+
+    summary_path = Path(
+        state.get("summary_path") or SUMMARY_FILE
+    )
+
+    try:
+
+        result = await persist_unified_qa_summary(
+            summary_path
+        )
+
+        # Add database metadata to unified report.
+        summary = load_json_if_exists(
+            summary_path
+        )
+
+        summary["database_persistence"] = result
+
+        summary_path.write_text(
+            json.dumps(summary, indent=4),
+            encoding="utf-8",
+        )
+
+        return {
+
+            "database_persistence_status": "success",
+
+            "database_persistence_output": json.dumps(
+                result,
+                indent=4,
+            ),
+
+            "database_test_run_id": result.get(
+                "test_run_id",
+                "",
+            ),
+        }
+
+    except Exception as error:
+
+        error_message = str(error)
+
+        print(
+            "\nDATABASE PERSISTENCE FAILED:",
+            error_message,
+        )
+
+        return {
+
+            "database_persistence_status": "failed",
+
+            "database_persistence_output": error_message,
+        }
 # --------------------------------------------------
 # GRAPH BUILDER
 # --------------------------------------------------
@@ -587,7 +699,10 @@ def build_unified_qa_graph():
         "finalize",
         finalize_node,
     )
-
+    workflow.add_node(
+        "persist_results",
+        persist_results_node,
+    )
     workflow.add_edge(
         START,
         "capture",
@@ -649,6 +764,11 @@ def build_unified_qa_graph():
 
     workflow.add_edge(
         "finalize",
+        "persist_results",
+    )
+
+    workflow.add_edge(
+        "persist_results",
         END,
     )
 
@@ -663,8 +783,13 @@ async def main():
 
     graph = build_unified_qa_graph()
 
+    run_id = uuid4().hex[:12]
+
+    # Archive old files before starting a new execution.
+    archive_previous_artifacts(run_id)
+
     initial_state = {
-        "run_id": uuid4().hex[:12],
+        "run_id": run_id,
     }
 
     print("\n==========================================")

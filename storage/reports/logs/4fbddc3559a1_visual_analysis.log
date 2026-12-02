@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 159, in _get_module_details
+  File "<frozen importlib._bootstrap_external>", line 1161, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1091, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/macbook/Documents/testpilot-ai/backend/app/agents/structured_vision_analysis.py", line 174
+    response = await session.send_and_wait(
+    ^^^^^^^^
+IndentationError: expected an indented block after 'with' statement on line 170

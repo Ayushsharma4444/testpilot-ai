@@ -1,0 +1,42 @@
+
+========== TESTPILOT FUNCTIONAL ENGINE ==========
+
+Frame: #1 - Dashboard
+Frame ID: 403:14
+URL: https://mosaic.cruip.com/
+Viewport: 1520x2506
+Running check: page-load
+PASSED - Website loaded successfully.
+Running check: body-rendered
+PASSED - Page body contains rendered content.
+Running check: page-title
+PASSED - Page title exists.
+Running check: document-ready
+PASSED - Document reached complete state.
+Running check: horizontal-overflow
+PASSED - No significant horizontal overflow.
+Running check: invalid-links
+PASSED - No invalid anchor href values found.
+Running check: broken-images
+PASSED - No broken loaded images detected.
+
+Running scenario: dashboard-search-modal
+Scenario status: passed
+
+Running scenario: dashboard-theme-toggle
+Scenario status: passed
+
+========== FUNCTIONAL TEST SUMMARY ==========
+
+Overall Status: passed
+Total Checks: 7
+Passed: 7
+Failed: 0
+Skipped: 0
+Scenarios: 2
+Scenario Passed: 2
+Scenario Failed: 0
+
+Report: /Users/macbook/Documents/testpilot-ai/storage/actual/functional/functional_test_report.json
+
+Functional testing completed!

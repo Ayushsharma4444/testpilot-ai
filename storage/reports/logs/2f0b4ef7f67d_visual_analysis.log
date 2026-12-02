@@ -1,0 +1,175 @@
+
+STRUCTURED VISUAL QA RESULT
+{
+    "project": "TestPilot AI",
+    "frame_id": "403:14",
+    "frame_name": "#1 - Dashboard",
+    "screenshots": {
+        "figma": "/Users/macbook/Documents/testpilot-ai/storage/figma/screenshots/pages/1---dashboard__403-14.png",
+        "actual": "/Users/macbook/Documents/testpilot-ai/storage/actual/screenshots/pages/1---dashboard__403-14.png"
+    },
+    "metrics": {
+        "pixel_difference": 10.03,
+        "ssim": 0.7875,
+        "regions": [
+            {
+                "x": 227,
+                "y": 874,
+                "width": 346,
+                "height": 329,
+                "area": 62391
+            },
+            {
+                "x": 172,
+                "y": 1395,
+                "width": 695,
+                "height": 204,
+                "area": 47516
+            },
+            {
+                "x": 865,
+                "y": 619,
+                "width": 604,
+                "height": 150,
+                "area": 27772
+            },
+            {
+                "x": 880,
+                "y": 2422,
+                "width": 592,
+                "height": 52,
+                "area": 20756
+            },
+            {
+                "x": 131,
+                "y": 320,
+                "width": 924,
+                "height": 71,
+                "area": 14832
+            },
+            {
+                "x": 899,
+                "y": 1739,
+                "width": 569,
+                "height": 38,
+                "area": 13463
+            },
+            {
+                "x": 1107,
+                "y": 1400,
+                "width": 78,
+                "height": 157,
+                "area": 9030
+            },
+            {
+                "x": 1198,
+                "y": 1387,
+                "width": 73,
+                "height": 157,
+                "area": 8487
+            },
+            {
+                "x": 591,
+                "y": 605,
+                "width": 63,
+                "height": 200,
+                "area": 7939
+            },
+            {
+                "x": 1299,
+                "y": 1415,
+                "width": 56,
+                "height": 172,
+                "area": 7690
+            }
+        ]
+    },
+    "analysis": {
+        "result": "match",
+        "figma_page_type": "Dashboard",
+        "actual_page_type": "Dashboard",
+        "confidence": 0.99,
+        "findings": [
+            {
+                "finding_type": "content_mismatch",
+                "category": "chart",
+                "severity": "medium",
+                "is_bug": true,
+                "title": "Right upper chart component differs",
+                "description": "The Figma card is identified as Average Order Value, while the deployed card is Real Time Value.",
+                "expected": "An Average Order Value card matching the reference.",
+                "actual": "A Real Time Value card is displayed instead.",
+                "recommendation": "Restore the Figma-specified card title and chart content, or update the design specification if this change is intentional.",
+                "confidence": 0.98,
+                "bounding_box": {
+                    "x": 865,
+                    "y": 619,
+                    "width": 604,
+                    "height": 150
+                },
+                "requires_human_review": false
+            },
+            {
+                "finding_type": "visual_defect",
+                "category": "extra_element",
+                "severity": "medium",
+                "is_bug": true,
+                "title": "Unexpected GitHub promotion toast",
+                "description": "The deployed page displays an extra bottom-right toast advertising Download on GitHub / Check Premium Version.",
+                "expected": "No promotional toast is present in the reference dashboard.",
+                "actual": "A dark promotion toast overlays the bottom-right area.",
+                "recommendation": "Remove the promotional toast or move it behind a deliberate feature/notification trigger.",
+                "confidence": 0.99,
+                "bounding_box": {
+                    "x": 880,
+                    "y": 2422,
+                    "width": 592,
+                    "height": 52
+                },
+                "requires_human_review": false
+            },
+            {
+                "finding_type": "dynamic_content",
+                "category": "content",
+                "severity": "info",
+                "is_bug": false,
+                "title": "Dashboard date and chart values vary",
+                "description": "The date range and plotted dashboard values differ between screenshots.",
+                "expected": "Dashboard dates and values may reflect the selected period or current data.",
+                "actual": "The reference shows Nov 28, 2024-Dec 19, 2024, while the deployed page shows Jan 20, 2022-Feb 09, 2022, with corresponding chart changes.",
+                "recommendation": "No change is required unless the expected reporting period or static content is specifically defined.",
+                "confidence": 0.97,
+                "bounding_box": {
+                    "x": 131,
+                    "y": 320,
+                    "width": 924,
+                    "height": 71
+                },
+                "requires_human_review": false
+            },
+            {
+                "finding_type": "dynamic_content",
+                "category": "chart",
+                "severity": "info",
+                "is_bug": false,
+                "title": "Direct and indirect chart values differ",
+                "description": "The primary Direct vs Indirect chart data and the nearby card data vary between captures.",
+                "expected": "Chart values may change as dashboard data updates.",
+                "actual": "The deployed Direct vs Indirect chart uses different numerical values and date labels than the reference.",
+                "recommendation": "Treat this as dynamic dashboard data unless the two screenshots use an identical dataset and period.",
+                "confidence": 0.96,
+                "bounding_box": {
+                    "x": 227,
+                    "y": 874,
+                    "width": 346,
+                    "height": 329
+                },
+                "requires_human_review": false
+            }
+        ],
+        "requires_human_review": false,
+        "summary": "Both screenshots show the same Acme dashboard page. The primary confirmed defects are a changed upper-right card/chart component and an unexpected bottom-right GitHub promotion toast; date ranges and data/chart values are dynamic."
+    }
+}
+
+Report saved: /Users/macbook/Documents/testpilot-ai/storage/diff/ai_analysis/structured_vision_analysis.json

@@ -1,7 +1,7 @@
 {
     "project": "TestPilot AI",
-    "run_id": "3b4e4d0eb462",
-    "generated_at": "2026-12-01T13:34:02.925489+00:00",
+    "run_id": "2f0b4ef7f67d",
+    "generated_at": "2026-12-01T15:51:03.578876+00:00",
     "pipeline_status": "completed",
     "stages": {
         "capture": "success",
@@ -14,17 +14,17 @@
     "visual_qa": {
         "page_verdict": "match",
         "confidence": 0.99,
-        "summary": "Both screenshots show the same Acme Inc. dashboard page. The main confirmed mismatch is that the deployed page replaces the reference \"Avg Order Value\" card with \"Real Time Value\" and adds an unexpected bottom-right promotional banner. Date ranges and chart numbers vary naturally and are not confirmed bugs.",
+        "summary": "Both screenshots show the same Acme dashboard page. The primary confirmed defects are a changed upper-right card/chart component and an unexpected bottom-right GitHub promotion toast; date ranges and data/chart values are dynamic.",
         "comparison": {
             "total_frames": 39,
             "compared": 1,
             "average_ssim": 0.7875,
-            "average_pixel_difference": 10.04
+            "average_pixel_difference": 10.03
         },
         "finding_statistics": {
-            "raw_findings": 3,
+            "raw_findings": 4,
             "confirmed_bugs": 2,
-            "observations": 1,
+            "observations": 2,
             "needs_review": 0,
             "duplicates_removed": 0
         }
@@ -54,12 +54,21 @@
         "functional_report": "/Users/macbook/Documents/testpilot-ai/storage/actual/functional/functional_test_report.json",
         "excel_report": "/Users/macbook/Documents/testpilot-ai/storage/reports/TestPilot_QA_Report.xlsx",
         "execution_logs": {
-            "capture": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_capture.log",
-            "compare": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_compare.log",
-            "visual_analysis": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_visual_analysis.log",
-            "finding_processor": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_finding_processor.log",
-            "functional_tests": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_functional_tests.log",
-            "excel_report": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/3b4e4d0eb462_excel_report.log"
+            "capture": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/2f0b4ef7f67d_capture.log",
+            "compare": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/2f0b4ef7f67d_compare.log",
+            "visual_analysis": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/2f0b4ef7f67d_visual_analysis.log",
+            "finding_processor": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/2f0b4ef7f67d_finding_processor.log",
+            "functional_tests": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/2f0b4ef7f67d_functional_tests.log",
+            "excel_report": "/Users/macbook/Documents/testpilot-ai/storage/reports/logs/2f0b4ef7f67d_excel_report.log"
         }
+    },
+    "database_persistence": {
+        "status": "persisted",
+        "project_id": "f9807609-777b-4e2b-9b82-7dfe7ba36ee5",
+        "test_run_id": "b3e68b82-e432-45ac-a680-7868bb51137a",
+        "findings_count": 4,
+        "confirmed_bugs": 2,
+        "observations": 2,
+        "needs_review": 0
     }
 }

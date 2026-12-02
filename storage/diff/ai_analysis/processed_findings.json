@@ -1,11 +1,11 @@
 {
     "project": "TestPilot AI",
-    "generated_at": "2026-12-01T13:34:02.767532+00:00",
+    "generated_at": "2026-12-01T15:51:03.415811+00:00",
     "frame_id": "403:14",
     "page_verdict": "match",
-    "summary": "Both screenshots show the same Acme Inc. dashboard page. The main confirmed mismatch is that the deployed page replaces the reference \"Avg Order Value\" card with \"Real Time Value\" and adds an unexpected bottom-right promotional banner. Date ranges and chart numbers vary naturally and are not confirmed bugs.",
+    "summary": "Both screenshots show the same Acme dashboard page. The primary confirmed defects are a changed upper-right card/chart component and an unexpected bottom-right GitHub promotion toast; date ranges and data/chart values are dynamic.",
     "metrics": {
-        "pixel_difference": 10.04,
+        "pixel_difference": 10.03,
         "ssim": 0.7875,
         "regions": [
             {
@@ -27,7 +27,7 @@
                 "y": 619,
                 "width": 604,
                 "height": 150,
-                "area": 27793
+                "area": 27772
             },
             {
                 "x": 880,
@@ -81,9 +81,9 @@
         ]
     },
     "statistics": {
-        "raw_findings": 3,
+        "raw_findings": 4,
         "confirmed_bugs": 2,
-        "observations": 1,
+        "observations": 2,
         "needs_review": 0,
         "duplicates_removed": 0
     },
@@ -91,16 +91,16 @@
         {
             "frame_id": "403:14",
             "frame_name": "#1 - Dashboard",
-            "category": "content",
+            "category": "chart",
             "finding_type": "content_mismatch",
-            "severity": "high",
+            "severity": "medium",
             "is_bug": true,
-            "title": "Middle-right card content differs",
-            "description": "The reference middle-right card is an \"Avg Order Value\" sales summary, while the deployed page shows a \"Real Time Value\" line chart.",
-            "expected": "An \"Avg Order Value\" card displaying the referenced bar-based comparison.",
-            "actual": "A \"Real Time Value\" card with a live-value line chart.",
-            "recommendation": "Restore the dashboard component specified in the reference, or confirm whether the deployed configuration intentionally replaced it.",
-            "confidence": 0.99,
+            "title": "Right upper chart component differs",
+            "description": "The Figma card is identified as Average Order Value, while the deployed card is Real Time Value.",
+            "expected": "An Average Order Value card matching the reference.",
+            "actual": "A Real Time Value card is displayed instead.",
+            "recommendation": "Restore the Figma-specified card title and chart content, or update the design specification if this change is intentional.",
+            "confidence": 0.98,
             "bounding_box": {
                 "x": 865,
                 "y": 619,
@@ -125,11 +125,11 @@
             "finding_type": "visual_defect",
             "severity": "medium",
             "is_bug": true,
-            "title": "Unexpected GitHub download banner",
-            "description": "The deployed page displays a fixed bottom-right promotion for downloading GitHub and checking a premium version; this element is absent from the reference.",
-            "expected": "No promotional banner over the bottom-right dashboard content.",
-            "actual": "A visible \"Download on GitHub \u00b7 Check Premium Version\" banner appears in the lower-right corner.",
-            "recommendation": "Remove the unintended promotion or add it to the approved design.",
+            "title": "Unexpected GitHub promotion toast",
+            "description": "The deployed page displays an extra bottom-right toast advertising Download on GitHub / Check Premium Version.",
+            "expected": "No promotional toast is present in the reference dashboard.",
+            "actual": "A dark promotion toast overlays the bottom-right area.",
+            "recommendation": "Remove the promotional toast or move it behind a deliberate feature/notification trigger.",
             "confidence": 0.99,
             "bounding_box": {
                 "x": 880,
@@ -157,13 +157,48 @@
             "finding_type": "dynamic_content",
             "severity": "info",
             "is_bug": false,
-            "title": "Date and dashboard values differ",
-            "description": "The date range and several dashboard metrics/chart values are different between the screenshots.",
-            "expected": "Different dated or time-varying dashboard data is acceptable when not constrained by the reference.",
-            "actual": "The deployed screenshot uses a newer date range and different values and chart points than the reference.",
-            "recommendation": "Treat these differences as dynamic data unless static values were specified.",
+            "title": "Dashboard date and chart values vary",
+            "description": "The date range and plotted dashboard values differ between screenshots.",
+            "expected": "Dashboard dates and values may reflect the selected period or current data.",
+            "actual": "The reference shows Nov 28, 2024-Dec 19, 2024, while the deployed page shows Jan 20, 2022-Feb 09, 2022, with corresponding chart changes.",
+            "recommendation": "No change is required unless the expected reporting period or static content is specifically defined.",
+            "confidence": 0.97,
+            "bounding_box": {
+                "x": 131,
+                "y": 320,
+                "width": 924,
+                "height": 71
+            },
+            "requires_human_review": false,
+            "figma_screenshot": "/Users/macbook/Documents/testpilot-ai/storage/figma/screenshots/pages/1---dashboard__403-14.png",
+            "actual_screenshot": "/Users/macbook/Documents/testpilot-ai/storage/actual/screenshots/pages/1---dashboard__403-14.png",
+            "classification_status": "observation",
+            "occurrences": [
+                {
+                    "frame_id": "403:14",
+                    "frame_name": "#1 - Dashboard"
+                }
+            ]
+        },
+        {
+            "frame_id": "403:14",
+            "frame_name": "#1 - Dashboard",
+            "category": "chart",
+            "finding_type": "dynamic_content",
+            "severity": "info",
+            "is_bug": false,
+            "title": "Direct and indirect chart values differ",
+            "description": "The primary Direct vs Indirect chart data and the nearby card data vary between captures.",
+            "expected": "Chart values may change as dashboard data updates.",
+            "actual": "The deployed Direct vs Indirect chart uses different numerical values and date labels than the reference.",
+            "recommendation": "Treat this as dynamic dashboard data unless the two screenshots use an identical dataset and period.",
             "confidence": 0.96,
-            "bounding_box": null,
+            "bounding_box": {
+                "x": 227,
+                "y": 874,
+                "width": 346,
+                "height": 329
+            },
             "requires_human_review": false,
             "figma_screenshot": "/Users/macbook/Documents/testpilot-ai/storage/figma/screenshots/pages/1---dashboard__403-14.png",
             "actual_screenshot": "/Users/macbook/Documents/testpilot-ai/storage/actual/screenshots/pages/1---dashboard__403-14.png",

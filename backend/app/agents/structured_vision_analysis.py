@@ -9,6 +9,17 @@ from copilot.session_events import AssistantMessageData
 from app.agents.test_copilot_vision import BACKEND_DIR, PROJECT_DIR, get_image_pair
 from app.schemas.visual_analysis import VisualQAAnalysis
 
+import os
+
+from dotenv import load_dotenv
+
+BACKEND_DIR = Path(__file__).resolve().parents[2]
+
+load_dotenv(BACKEND_DIR / ".env")
+
+COPILOT_ANALYSIS_TIMEOUT = float(
+    os.getenv("COPILOT_ANALYSIS_TIMEOUT_SECONDS", "240")
+)
 
 async def analyze_structured():
 
@@ -175,16 +186,17 @@ Return structured data matching the supplied schema.
                     },
                 ],
                 response_schema=VisualQAAnalysis,
+                timeout=COPILOT_ANALYSIS_TIMEOUT,
             )
 
-    if response is None or not isinstance(
-        response.data, AssistantMessageData
-    ):
-        raise RuntimeError("Copilot did not return a valid structured response.")
+        if response is None or not isinstance(
+            response.data, AssistantMessageData
+        ):
+            raise RuntimeError("Copilot did not return a valid structured response.")
 
-    result = VisualQAAnalysis.model_validate_json(
-        response.data.content
-    )
+        result = VisualQAAnalysis.model_validate_json(
+            response.data.content
+        )
 
     # Save structured result.
     BACKEND_DIR = Path(__file__).resolve().parents[2]

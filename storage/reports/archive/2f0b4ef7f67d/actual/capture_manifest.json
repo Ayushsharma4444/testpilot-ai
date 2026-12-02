@@ -1,0 +1,26 @@
+{
+    "generated_at": "2026-12-01T15:44:03.532380+00:00",
+    "total_frames": 1,
+    "successful": 1,
+    "failed": 0,
+    "captures": [
+        {
+            "frame_id": "403:14",
+            "frame_name": "#1 - Dashboard",
+            "status": "success",
+            "viewport": {
+                "width": 1520,
+                "height": 2506,
+                "device_scale_factor": 1,
+                "is_mobile": false
+            },
+            "url": "https://mosaic.cruip.com/",
+            "screenshot_path": "storage/actual/screenshots/pages/1---dashboard__403-14.png",
+            "http_status": 200,
+            "page_title": "Vite App",
+            "console_errors": [],
+            "page_errors": [],
+            "final_url": "https://mosaic.cruip.com/"
+        }
+    ]
+}

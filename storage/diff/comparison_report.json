@@ -6,7 +6,7 @@
     "dimension_mismatches": 0,
     "failed": 0,
     "average_ssim": 0.7875,
-    "average_pixel_difference": 10.04,
+    "average_pixel_difference": 10.03,
     "unmatched_figma_frame_ids": [
         "403:1039",
         "403:1088",
@@ -57,12 +57,12 @@
                 "width": 1520,
                 "height": 2506
             },
-            "pixel_difference_percentage": 10.04,
-            "different_pixels": 382279,
+            "pixel_difference_percentage": 10.03,
+            "different_pixels": 382119,
             "total_pixels": 3809120,
             "ssim_score": 0.7875,
             "ssim_percentage": 78.75,
-            "difference_regions_count": 511,
+            "difference_regions_count": 509,
             "difference_regions": [
                 {
                     "x": 227,
@@ -83,7 +83,7 @@
                     "y": 619,
                     "width": 604,
                     "height": 150,
-                    "area": 27793
+                    "area": 27772
                 },
                 {
                     "x": 880,
@@ -303,13 +303,6 @@
                     "area": 2040
                 },
                 {
-                    "x": 902,
-                    "y": 813,
-                    "width": 576,
-                    "height": 11,
-                    "area": 2027
-                },
-                {
                     "x": 880,
                     "y": 1837,
                     "width": 172,
@@ -427,6 +420,13 @@
                     "width": 40,
                     "height": 40,
                     "area": 1205
+                },
+                {
+                    "x": 902,
+                    "y": 813,
+                    "width": 576,
+                    "height": 11,
+                    "area": 1194
                 },
                 {
                     "x": 469,

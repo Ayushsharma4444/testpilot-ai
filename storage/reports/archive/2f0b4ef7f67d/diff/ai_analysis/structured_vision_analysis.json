@@ -1,0 +1,161 @@
+{
+    "project": "TestPilot AI",
+    "frame_id": "403:14",
+    "frame_name": "#1 - Dashboard",
+    "screenshots": {
+        "figma": "/Users/macbook/Documents/testpilot-ai/storage/figma/screenshots/pages/1---dashboard__403-14.png",
+        "actual": "/Users/macbook/Documents/testpilot-ai/storage/actual/screenshots/pages/1---dashboard__403-14.png"
+    },
+    "metrics": {
+        "pixel_difference": 10.03,
+        "ssim": 0.7875,
+        "regions": [
+            {
+                "x": 227,
+                "y": 874,
+                "width": 346,
+                "height": 329,
+                "area": 62391
+            },
+            {
+                "x": 172,
+                "y": 1395,
+                "width": 695,
+                "height": 204,
+                "area": 47516
+            },
+            {
+                "x": 865,
+                "y": 619,
+                "width": 604,
+                "height": 150,
+                "area": 27798
+            },
+            {
+                "x": 880,
+                "y": 2422,
+                "width": 592,
+                "height": 52,
+                "area": 20756
+            },
+            {
+                "x": 131,
+                "y": 320,
+                "width": 924,
+                "height": 71,
+                "area": 14832
+            },
+            {
+                "x": 899,
+                "y": 1739,
+                "width": 569,
+                "height": 38,
+                "area": 13463
+            },
+            {
+                "x": 1107,
+                "y": 1400,
+                "width": 78,
+                "height": 157,
+                "area": 9030
+            },
+            {
+                "x": 1198,
+                "y": 1387,
+                "width": 73,
+                "height": 157,
+                "area": 8487
+            },
+            {
+                "x": 591,
+                "y": 605,
+                "width": 63,
+                "height": 200,
+                "area": 7939
+            },
+            {
+                "x": 1299,
+                "y": 1415,
+                "width": 56,
+                "height": 172,
+                "area": 7690
+            }
+        ]
+    },
+    "analysis": {
+        "result": "match",
+        "figma_page_type": "Dashboard",
+        "actual_page_type": "Dashboard",
+        "confidence": 0.99,
+        "findings": [
+            {
+                "finding_type": "content_mismatch",
+                "category": "content",
+                "severity": "high",
+                "is_bug": true,
+                "title": "Right-hand card component mismatch",
+                "description": "The right-hand component in the second card row is different between reference and implementation.",
+                "expected": "The reference displays an \"AVG Order Value\" card.",
+                "actual": "The deployed page displays a \"Real Time Value\" card instead.",
+                "recommendation": "Restore the \"AVG Order Value\" card or confirm that the design was intentionally revised.",
+                "confidence": 0.99,
+                "bounding_box": {
+                    "x": 865,
+                    "y": 619,
+                    "width": 604,
+                    "height": 150
+                },
+                "requires_human_review": false
+            },
+            {
+                "finding_type": "visual_defect",
+                "category": "missing_element",
+                "severity": "medium",
+                "is_bug": true,
+                "title": "Refund reason segmented bar missing",
+                "description": "The reason-for-refunds section differs because the segmented horizontal bar is absent in the deployed page.",
+                "expected": "A segmented horizontal bar appears below the refund count, alongside the legend.",
+                "actual": "Only the refund count and legend are shown; the segmented bar is missing.",
+                "recommendation": "Add the segmented bar component and match the reference proportions and segment colors.",
+                "confidence": 0.97,
+                "bounding_box": null,
+                "requires_human_review": false
+            },
+            {
+                "finding_type": "visual_defect",
+                "category": "extra_element",
+                "severity": "medium",
+                "is_bug": true,
+                "title": "Unexpected GitHub promotion banner",
+                "description": "An extra floating promotion banner appears only in the deployed screenshot.",
+                "expected": "No GitHub promotion banner should appear below the Income/Expenses panel.",
+                "actual": "A bottom-right banner offers \"Download on GitHub\" and a premium version.",
+                "recommendation": "Remove the development or promotional banner from the production dashboard.",
+                "confidence": 0.99,
+                "bounding_box": {
+                    "x": 880,
+                    "y": 2422,
+                    "width": 592,
+                    "height": 52
+                },
+                "requires_human_review": false
+            },
+            {
+                "finding_type": "dynamic_content",
+                "category": "chart",
+                "severity": "info",
+                "is_bug": false,
+                "title": "Dashboard chart values and date ranges differ",
+                "description": "The sales, direct-versus-indirect, sales-over-time, and sales-versus-refunds charts contain different periods and values.",
+                "expected": "Chart values and dates may change with dashboard data.",
+                "actual": "The deployed screenshots use different dates and values than the reference.",
+                "recommendation": "Treat these differences as dynamic data unless the reference data is required to remain fixed.",
+                "confidence": 0.99,
+                "bounding_box": null,
+                "requires_human_review": false
+            }
+        ],
+        "requires_human_review": false,
+        "summary": "The screenshots show the same dashboard application and page, with one wrong card component, one missing refunds visualization element, and an extra production banner. Chart and numeric differences appear dynamic and are not confirmed bugs."
+    }
+}

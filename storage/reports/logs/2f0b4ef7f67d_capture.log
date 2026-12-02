@@ -1,0 +1,16 @@
+Selected frames for testing: 1
+
+========== TESTPILOT BROWSER CAPTURE ==========
+
+Total Figma frames: 1
+
+[1/1] Capturing: #1 - Dashboard
+SUCCESS: 1520x2506 -> 1---dashboard__403-14.png
+
+========== CAPTURE SUMMARY ==========
+Total: 1
+Successful: 1
+Failed: 0
+Manifest: /Users/macbook/Documents/testpilot-ai/storage/actual/capture_manifest.json
+
+Browser capture completed!
