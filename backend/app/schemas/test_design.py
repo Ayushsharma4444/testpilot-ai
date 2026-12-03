@@ -206,3 +206,18 @@ class PlannedTestStep(BaseModel):
 class TestCaseExecutionPlan(BaseModel):
 
     steps: list[PlannedTestStep]
+
+
+class BatchedTestCaseExecutionPlan(BaseModel):
+
+    traceability_id: str = Field(
+        min_length=1,
+        max_length=255,
+    )
+
+    steps: list[PlannedTestStep]
+
+
+class TestCaseExecutionPlanBatch(BaseModel):
+
+    plans: list[BatchedTestCaseExecutionPlan]

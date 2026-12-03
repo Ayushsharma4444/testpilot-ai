@@ -17,6 +17,10 @@ ALLOWED_PRIORITY = {
     "high": "High",
     "medium": "Medium",
     "low": "Low",
+    "p1": "Critical",
+    "p2": "High",
+    "p3": "Medium",
+    "p4": "Low",
 }
 
 ALLOWED_SEVERITY = {
@@ -385,7 +389,7 @@ def parse_test_case_workbook(
 
                 errors.append(
                     f"Row {row_number}: Invalid priority. "
-                    "Allowed: Critical, High, Medium, Low."
+                    "Allowed: P1, P2, P3, P4 or Critical, High, Medium, Low."
                 )
 
                 continue

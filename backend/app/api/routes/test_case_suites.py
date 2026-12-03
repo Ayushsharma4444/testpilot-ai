@@ -546,7 +546,7 @@ async def download_test_case_template():
     # Priority dropdown.
     priority_validation = DataValidation(
         type="list",
-        formula1='"Critical,High,Medium,Low"',
+        formula1='"P1,P2,P3,P4,Critical,High,Medium,Low"',
         allow_blank=True,
     )
 

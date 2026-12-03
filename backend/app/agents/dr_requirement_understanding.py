@@ -1,11 +1,11 @@
-import asyncio
 import json
 import os
 import re
-
-from typing import Any
+import logging
 
 from copilot import CopilotClient
+
+logger = logging.getLogger(__name__)
 
 from pydantic import ValidationError
 
@@ -14,16 +14,15 @@ from app.schemas.dr_requirements import (
     DRUnderstandingResult,
 )
 
-
-class DRUnderstandingError(Exception):
-    pass
-
-
 MAX_CHUNK_CHARS = 12000
 
 DEFAULT_TIMEOUT = 240
 
 PROMPT_VERSION = "1.0"
+
+
+class DRUnderstandingError(Exception):
+    pass
 
 
 def normalize_dr_no(value: str | None) -> str | None:
@@ -110,7 +109,6 @@ def create_text_chunks(
 ) -> list[dict]:
 
     chunks = []
-
     current_parts = []
     current_pages = set()
     current_size = 0
@@ -222,10 +220,10 @@ IMPORTANT RULES:
 5. If an explicit DR ID exists, preserve it.
    Otherwise return null for dr_no.
 
-6. Assign an appropriate requirement_type:
+6. Assign an appropriate requirement_type. It must be exactly one of:
    functional, business_rule, validation, navigation,
-   ui_behavior, data_handling, security,
-   accessibility, performance, other.
+   ui_behavior, data_handling, security, accessibility,
+   performance, or other.
 
 7. acceptance_criteria must contain only criteria
    explicitly supported by the DR.
@@ -315,13 +313,91 @@ def extract_json_response(
             text[start:]
         )
 
-        return parsed
+        return normalize_requirement_types(parsed)
 
     except json.JSONDecodeError as exc:
 
         raise DRUnderstandingError(
             "AI returned invalid JSON."
         ) from exc
+
+
+# async def analyze_chunk_with_copilot(
+#     client: CopilotClient,
+#     prompt: str,
+# ) -> DRUnderstandingResult:
+
+#     model = os.getenv(
+#         "COPILOT_MODEL",
+#         "auto",
+#     )
+
+#     timeout = int(
+#         os.getenv(
+#             "COPILOT_ANALYSIS_TIMEOUT_SECONDS",
+#             str(DEFAULT_TIMEOUT),
+#         )
+#     )
+
+#     session = await client.create_session(
+#             model=model,
+#             tools={"available_tools": []},
+#             events={"streaming": True},
+#         )
+
+
+#     def log_copilot_event(event):
+#         logger.info(
+#             "Copilot event received: %s",
+#             event.type,
+#         )
+
+#         if "error" in str(event.type).lower():
+#             logger.error(
+#                 "Copilot event error: %s",
+#                 getattr(event.data, "message", "Unknown error"),
+#             )
+
+#     session.on(log_copilot_event)
+
+#     try:
+
+#         response = await session.send_and_wait(
+#             prompt,
+#             timeout=timeout,
+#         )
+
+#         if response is None:
+
+#             raise DRUnderstandingError(
+#                 "Copilot returned an empty response."
+#             )
+
+#         content = response.data.content
+
+#         if not content:
+
+#             raise DRUnderstandingError(
+#                 "Copilot response content is empty."
+#             )
+
+#         parsed = extract_json_response(
+#             content
+#         )
+
+#         return DRUnderstandingResult.model_validate(
+#             parsed
+#         )
+
+#     except ValidationError as exc:
+
+#         raise DRUnderstandingError(
+#             f"AI response validation failed: {exc}"
+#         ) from exc
+
+#     finally:
+
+#         await session.disconnect()
 
 
 async def analyze_chunk_with_copilot(
@@ -343,12 +419,33 @@ async def analyze_chunk_with_copilot(
 
     session = await client.create_session(
         model=model,
+        tools={
+            "available_tools": [],
+        },
+        events={
+            "streaming": True,
+        },
     )
 
     try:
 
-        response = await asyncio.wait_for(
-            session.send_and_wait(prompt),
+        def log_copilot_event(event):
+
+            logger.info(
+                "DR Copilot event: %s",
+                event.type,
+            )
+
+        session.on(log_copilot_event)
+
+        logger.info(
+            "Starting DR requirement analysis. Model=%s Timeout=%s",
+            model,
+            timeout,
+        )
+
+        response = await session.send_and_wait(
+            prompt,
             timeout=timeout,
         )
 
@@ -366,9 +463,7 @@ async def analyze_chunk_with_copilot(
                 "Copilot response content is empty."
             )
 
-        parsed = extract_json_response(
-            content
-        )
+        parsed = extract_json_response(content)
 
         return DRUnderstandingResult.model_validate(
             parsed
@@ -383,7 +478,6 @@ async def analyze_chunk_with_copilot(
     finally:
 
         await session.disconnect()
-
 
 def merge_requirements(
     requirements: list[ExtractedRequirement],
@@ -488,11 +582,25 @@ async def understand_dr_document(
             "No readable document text found."
         )
 
+    
     client = CopilotClient(
         mode="coding-agent",
+
+        observability={
+            "log_level": "debug",
+        },
     )
 
     await client.start()
+
+    auth_status = await client.get_auth_status()
+
+    if not auth_status.is_authenticated:
+        await client.stop()
+        raise DRUnderstandingError(
+            "GitHub Copilot is not authenticated. "
+            "Run 'copilot' from the terminal and complete the login flow."
+        )
 
     all_requirements = []
 
@@ -589,3 +697,45 @@ async def understand_dr_document(
         "prompt_version": PROMPT_VERSION,
 
     }
+
+def normalize_requirement_types(parsed: dict) -> dict:
+    allowed_types = {
+        "functional",
+        "business_rule",
+        "validation",
+        "navigation",
+        "ui_behavior",
+        "data_handling",
+        "security",
+        "accessibility",
+        "performance",
+        "other",
+    }
+
+    aliases = {
+        "reliability": "performance",
+        "availability": "performance",
+        "maintainability": "other",
+        "usability": "ui_behavior",
+        "compatibility": "other",
+        "scalability": "performance",
+    }
+
+    requirements = parsed.get("requirements")
+    if not isinstance(requirements, list):
+        return parsed
+
+    for requirement in requirements:
+        if not isinstance(requirement, dict):
+            continue
+
+        requirement_type = requirement.get("requirement_type")
+        if not isinstance(requirement_type, str):
+            requirement["requirement_type"] = "other"
+            continue
+
+        normalized = requirement_type.strip().lower().replace("-", "_").replace(" ", "_")
+        normalized = aliases.get(normalized, normalized)
+        requirement["requirement_type"] = normalized if normalized in allowed_types else "other"
+
+    return parsed

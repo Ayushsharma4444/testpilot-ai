@@ -18,6 +18,7 @@ import {
   uploadTestCasesExcel,
   understandDrDocument,
 } from "@/lib/api/screen-documents";
+import ScreenReviewPanel from "@/features/screens/components/screen-review-panel";
 
 interface Props {
   projectId: string;
@@ -576,6 +577,8 @@ export function ScreenConfigurationPage({
           </div>
 
         </section>
+
+        <ScreenReviewPanel screenId={screenId} />
 
       </div>
     </AppLayout>

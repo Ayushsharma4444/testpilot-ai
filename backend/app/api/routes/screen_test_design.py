@@ -37,6 +37,7 @@ from app.services.test_case_coverage import (
 from app.agents.test_design_agent import (
     generate_test_suggestions,
     generate_execution_plan,
+    generate_batch_execution_plan,
     TestDesignError,
 )
 from app.models.test_step_plan import TestStepPlan
@@ -864,6 +865,9 @@ async def generate_screen_execution_plans(
 
     errors = []
 
+    batch_cases = []
+    batch_context = []
+
     for case in cases:
 
         requirement_data = None
@@ -871,192 +875,137 @@ async def generate_screen_execution_plans(
         if case.requirement:
 
             requirement_data = {
-
                 "dr_no": case.requirement.dr_no,
-
                 "title": case.requirement.title,
-
-                "requirement_text": (
-                    case.requirement.requirement_text
-                ),
-
-                "acceptance_criteria": (
-                    case.requirement.acceptance_criteria
-                ),
-
-                "preconditions": (
-                    case.requirement.preconditions or []
-                ),
-
+                "requirement_text": case.requirement.requirement_text,
+                "acceptance_criteria": case.requirement.acceptance_criteria,
+                "preconditions": case.requirement.preconditions or [],
             }
 
         case_steps = [
-
             {
-
                 "step_no": step.step_no,
-
                 "test_step": step.test_step,
-
-                "expected_result": (
-                    step.expected_result
-                ),
-
+                "expected_result": step.expected_result,
             }
-
-            for step in sorted(
-                case.steps,
-                key=lambda item: item.step_no,
-            )
-
+            for step in sorted(case.steps, key=lambda item: item.step_no)
         ]
 
         case_payload = {
-
             "traceability_id": case.traceability_id,
-
             "scenario": case.scenario,
-
             "dr_no": case.dr_no,
-
             "steps": case_steps,
-
+            "requirement": requirement_data,
         }
 
         steps_to_generate = [
-
             step
-
             for step in case.steps
-
-            if (
-                regenerate
-
-                or step.id not in latest_plan_by_step
-
-            )
-
+            if regenerate or step.id not in latest_plan_by_step
         ]
 
         if not steps_to_generate:
-
             continue
+
+        batch_cases.append(case_payload)
+        batch_context.append((case, steps_to_generate))
+
+    if batch_cases:
 
         try:
 
-            ai_plan = await generate_execution_plan(
-
+            batch_plan = await generate_batch_execution_plan(
                 screen_route=screen.app_route,
-
-                test_case=case_payload,
-
-                requirement=requirement_data,
-
+                test_cases=batch_cases,
+                requirement=None,
             )
 
         except TestDesignError as exc:
 
-            errors.append({
-
-                "test_case": case.traceability_id,
-
-                "error": str(exc),
-
-            })
-
-            continue
-
-        ai_plan_map = {
-
-            step.step_no: step
-
-            for step in ai_plan.steps
-
-        }
-
-        for test_step in steps_to_generate:
-
-            planned_step = ai_plan_map.get(
-                test_step.step_no
-            )
-
-            if not planned_step:
-
+            for case, _ in batch_context:
                 errors.append({
-
                     "test_case": case.traceability_id,
-
-                    "step_no": test_step.step_no,
-
-                    "error": "AI did not return a plan for this step.",
-
+                    "error": str(exc),
                 })
 
-                continue
+        else:
 
-            if planned_step.needs_input:
+            ai_plan_by_traceability = {
+                plan.traceability_id: plan
+                for plan in batch_plan.plans
+            }
 
-                plan_status = "needs_input"
+            for case, steps_to_generate in batch_context:
 
-            elif (
-                planned_step.needs_review
-                or any(
-                    action.action == "manual_review"
-                    for action in planned_step.actions
-                )
-            ):
+                ai_plan = ai_plan_by_traceability.get(case.traceability_id)
 
-                plan_status = "needs_review"
+                if ai_plan is None:
+                    errors.append({
+                        "test_case": case.traceability_id,
+                        "error": "AI did not return a plan for this test case.",
+                    })
+                    continue
 
-            else:
+                ai_plan_map = {
+                    step.step_no: step
+                    for step in ai_plan.steps
+                }
 
-                plan_status = "ready_for_review"
+                for test_step in steps_to_generate:
 
-            previous_plan = latest_plan_by_step.get(
-                test_step.id
-            )
+                    planned_step = ai_plan_map.get(test_step.step_no)
 
-            version = (
-                previous_plan.version + 1
-                if previous_plan
-                else 1
-            )
+                    if not planned_step:
+                        errors.append({
+                            "test_case": case.traceability_id,
+                            "step_no": test_step.step_no,
+                            "error": "AI did not return a plan for this step.",
+                        })
+                        continue
 
-            plan_json = planned_step.model_dump()
+                    if planned_step.needs_input:
+                        plan_status = "needs_input"
+                    elif (
+                        planned_step.needs_review
+                        or any(
+                            action.action == "manual_review"
+                            for action in planned_step.actions
+                        )
+                    ):
+                        plan_status = "needs_review"
+                    else:
+                        plan_status = "ready_for_review"
 
-            plan = TestStepPlan(
+                    previous_plan = latest_plan_by_step.get(test_step.id)
 
-                id=uuid.uuid4(),
+                    version = (
+                        previous_plan.version + 1
+                        if previous_plan
+                        else 1
+                    )
 
-                test_step_id=test_step.id,
+                    plan_json = planned_step.model_dump()
 
-                version=version,
+                    plan = TestStepPlan(
+                        id=uuid.uuid4(),
+                        test_step_id=test_step.id,
+                        version=version,
+                        plan_status=plan_status,
+                        plan_json=plan_json,
+                        warnings=planned_step.warnings,
+                        prompt_version="1.0",
+                    )
 
-                plan_status=plan_status,
+                    db.add(plan)
 
-                plan_json=plan_json,
-
-                warnings=planned_step.warnings,
-
-                prompt_version="1.0",
-
-            )
-
-            db.add(plan)
-
-            created_plans.append({
-
-                "test_case": case.traceability_id,
-
-                "step_no": test_step.step_no,
-
-                "plan_id": str(plan.id),
-
-                "status": plan_status,
-
-                "actions": plan_json["actions"],
-
-            })
+                    created_plans.append({
+                        "test_case": case.traceability_id,
+                        "step_no": test_step.step_no,
+                        "plan_id": str(plan.id),
+                        "status": plan_status,
+                        "actions": plan_json["actions"],
+                    })
 
     await db.commit()
 

@@ -236,7 +236,7 @@ def create_test_case_template() -> bytes:
 
         "F1": "Expected application behaviour.",
 
-        "G1": "Critical, High, Medium or Low.",
+        "G1": "Priority: P1, P2, P3 or P4 (also accepts Critical, High, Medium or Low).",
 
         "H1": "Critical, High, Medium or Low.",
 
@@ -253,7 +253,7 @@ def create_test_case_template() -> bytes:
 
     priority_validation = DataValidation(
         type="list",
-        formula1='"Critical,High,Medium,Low"',
+        formula1='"P1,P2,P3,P4,Critical,High,Medium,Low"',
     )
 
     sheet.add_data_validation(
