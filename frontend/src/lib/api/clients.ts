@@ -46,3 +46,36 @@ export async function apiRequest<T>(
 
   return response.json() as Promise<T>;
 }
+
+export async function apiUpload<T>(
+  endpoint: string,
+  formData: FormData
+): Promise<T> {
+  const response = await fetch(
+    `${API_BASE_URL}${endpoint}`,
+    {
+      method: "POST",
+      body: formData,
+      cache: "no-store",
+    }
+  );
+
+  if (!response.ok) {
+    let message = `Upload failed: ${response.status}`;
+
+    try {
+      const error = await response.json();
+
+      message =
+        error.detail ||
+        error.message ||
+        message;
+    } catch {
+      // Keep fallback message.
+    }
+
+    throw new Error(message);
+  }
+
+  return response.json() as Promise<T>;
+}

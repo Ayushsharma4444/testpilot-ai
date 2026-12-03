@@ -139,3 +139,10 @@ class TestRun(Base):
         cascade="all, delete-orphan",
         passive_deletes=True,
     )
+    
+    screen_executions: Mapped[list["ScreenTestExecution"]] = relationship(
+        "ScreenTestExecution",
+        back_populates="test_run",
+        cascade="all, delete-orphan",
+        passive_deletes=True,
+    )

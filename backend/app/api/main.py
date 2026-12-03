@@ -29,6 +29,27 @@ from app.api.routes.screen_test_cases import (
 from app.api.routes.screen_test_design import (
     router as screen_test_design_router,
 )
+from app.api.routes.screen_functional_execution import (
+    router as screen_functional_execution_router,
+)
+from app.api.routes.screen_qa_runs import (
+    router as screen_qa_runs_router,
+)
+from app.api.routes.screen_findings import (
+    router as screen_findings_router,
+)
+from app.api.routes.project_qa_runs import (
+    router as project_qa_runs_router,
+)
+from app.api.routes.screen_reports import (
+    router as screen_reports_router,
+)
+from app.api.routes.project_reports import (
+    router as project_reports_router,
+)
+
+
+
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -73,6 +94,23 @@ app.include_router(
 app.include_router(
     screen_test_design_router
 )
+app.include_router(
+    screen_functional_execution_router
+)
+app.include_router(
+    screen_qa_runs_router
+)
+app.include_router(
+    screen_findings_router
+)
+app.include_router(project_qa_runs_router)
+app.include_router(
+    screen_reports_router
+)
+app.include_router(
+    project_reports_router
+)
+
 
 @app.get("/")
 async def root():

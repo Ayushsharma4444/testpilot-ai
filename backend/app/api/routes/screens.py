@@ -106,6 +106,10 @@ async def serialize_screens(
             "documents": {
 
                 "dr_pdf": {
+                    "id": (
+                        str(dr_document.id)
+                        if dr_document else None
+                    ),
                     "uploaded": dr_document is not None,
                     "filename": (
                         dr_document.original_filename
@@ -118,6 +122,10 @@ async def serialize_screens(
                 },
 
                 "test_cases_xlsx": {
+                    "id": (
+                        str(test_document.id)
+                        if test_document else None
+                    ),
                     "uploaded": test_document is not None,
                     "filename": (
                         test_document.original_filename

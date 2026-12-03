@@ -1,4 +1,6 @@
-import type { ReactNode } from "react";
+"use client";
+
+import { useState, type ReactNode } from "react";
 
 import { AppSidebar } from "./app-sidebar";
 import { AppHeader } from "./app-header";
@@ -14,21 +16,28 @@ export function AppLayout({
   title,
   description,
 }: AppLayoutProps) {
+  const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
     <div className="flex min-h-screen bg-slate-50">
 
-      <AppSidebar />
+      <AppSidebar
+        mobileOpen={mobileOpen}
+        onClose={() => setMobileOpen(false)}
+      />
 
       <div className="flex min-w-0 flex-1 flex-col">
 
         <AppHeader
           title={title}
           description={description}
+          onMenuClick={() => setMobileOpen(true)}
         />
 
-        <main className="flex-1 p-6 lg:p-10">
-          {children}
+        <main className="flex-1 p-4 sm:p-6 lg:p-10">
+          <div className="mx-auto w-full max-w-[1600px]">
+            {children}
+          </div>
         </main>
 
       </div>

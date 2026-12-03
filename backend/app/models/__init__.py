@@ -15,6 +15,9 @@ from app.models.test_case import (
 )
 from app.models.test_case_suggestion import TestCaseSuggestion
 from app.models.test_step_plan import TestStepPlan
+from app.models.screen_test_execution import ScreenTestExecution
+from app.models.screen_finding import ScreenFinding
+from app.models.functional_step_result import FunctionalStepResult
 
 __all__ = [
     "Project",
@@ -28,4 +31,7 @@ __all__ = [
     "Screen",
     "ScreenDocument",
     "Requirement",
+    "ScreenTestExecution",
+    "FunctionalStepResult",
+    "ScreenFinding",
 ]

@@ -39,7 +39,8 @@ from app.agents.test_design_agent import (
     generate_execution_plan,
     TestDesignError,
 )
-
+from app.models.test_step_plan import TestStepPlan
+from app.models.test_case import TestStep
 
 router = APIRouter(
     prefix="/api",
@@ -1224,5 +1225,94 @@ async def get_screen_execution_plans(
         ),
 
         "steps": response,
+
+    }
+
+@router.post(
+    "/screens/{screen_id}/execution-plans/{plan_id}/approve"
+)
+async def approve_execution_plan(
+
+    screen_id: UUID,
+
+    plan_id: UUID,
+
+    db: AsyncSession = Depends(get_db),
+
+):
+
+    result = await db.execute(
+
+        select(TestStepPlan)
+
+        .join(
+            TestStep,
+            TestStep.id == TestStepPlan.test_step_id,
+        )
+
+        .join(
+            TestCase,
+            TestCase.id == TestStep.test_case_id,
+        )
+
+        .join(
+            TestCaseSuite,
+            TestCaseSuite.id == TestCase.suite_id,
+        )
+
+        .where(
+
+            TestStepPlan.id == plan_id,
+
+            TestCaseSuite.screen_id == screen_id,
+
+            TestCaseSuite.status == "active",
+
+        )
+
+    )
+
+    plan = result.scalar_one_or_none()
+
+    if not plan:
+
+        raise HTTPException(
+            status_code=404,
+            detail="Execution plan not found.",
+        )
+
+    if plan.plan_status != "ready_for_review":
+
+        raise HTTPException(
+            status_code=409,
+            detail=(
+                "Only ready_for_review plans can be approved. "
+                "Plans requiring input or manual review must "
+                "be corrected first."
+            ),
+        )
+
+    if not plan.plan_json:
+
+        raise HTTPException(
+            status_code=422,
+            detail="Execution plan is empty.",
+        )
+
+    plan.plan_status = "approved"
+
+    plan.approved_at = datetime.now(
+        timezone.utc
+    )
+
+    await db.commit()
+
+    return {
+
+        "status": "approved",
+
+        "plan_id": str(plan.id),
+
+        "approved_at": plan.approved_at.isoformat(),
 
     }
