@@ -19,6 +19,10 @@ from sqlalchemy.orm import (
 
 from app.db.base import Base
 
+from sqlalchemy import String, Text, DateTime
+from sqlalchemy.orm import Mapped, mapped_column
+from datetime import datetime, timezone
+
 
 class Project(Base):
 
@@ -72,3 +76,32 @@ class Project(Base):
         cascade="all, delete-orphan",
         passive_deletes=True,
     )
+    test_case_suites: Mapped[list["TestCaseSuite"]] = relationship(
+        back_populates="project",
+        cascade="all, delete-orphan",
+    )
+    screens: Mapped[list["Screen"]] = relationship(
+        "Screen",
+        back_populates="project",
+        cascade="all, delete-orphan",
+    )
+    figma_file_url: Mapped[str | None] = mapped_column(
+        Text,
+        nullable=True,
+    )
+
+    figma_file_key: Mapped[str | None] = mapped_column(
+        String(150),
+        nullable=True,
+    )
+
+    figma_version: Mapped[str | None] = mapped_column(
+        String(150),
+        nullable=True,
+    )
+
+    figma_last_synced_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True),
+        nullable=True,
+    )
+        

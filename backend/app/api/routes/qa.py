@@ -336,3 +336,76 @@ async def list_findings(
     result = await db.scalars(query)
 
     return list(result.all())
+
+
+@router.get(
+    "/runs",
+    response_model=list[TestRunRead],
+)
+async def list_all_test_runs(
+    limit: int = 100,
+    db: AsyncSession = Depends(get_db),
+):
+
+    limit = min(max(limit, 1), 500)
+
+    result = await db.scalars(
+        select(TestRun)
+        .order_by(TestRun.created_at.desc())
+        .limit(limit)
+    )
+
+    return list(result.all())
+
+@router.get(
+    "/findings",
+    response_model=list[FindingRead],
+)
+async def list_all_findings(
+    project_id: uuid.UUID | None = None,
+    severity: str | None = None,
+    category: str | None = None,
+    is_bug: bool | None = None,
+    limit: int = 200,
+    db: AsyncSession = Depends(get_db),
+):
+
+    limit = min(max(limit, 1), 500)
+
+    query = (
+        select(Finding)
+        .join(
+            TestRun,
+            Finding.test_run_id == TestRun.id,
+        )
+    )
+
+    if project_id:
+        query = query.where(
+            TestRun.project_id == project_id
+        )
+
+    if severity:
+        query = query.where(
+            Finding.severity == severity.lower()
+        )
+
+    if category:
+        query = query.where(
+            Finding.category == category.lower()
+        )
+
+    if is_bug is not None:
+        query = query.where(
+            Finding.is_bug == is_bug
+        )
+
+    query = (
+        query
+        .order_by(Finding.created_at.desc())
+        .limit(limit)
+    )
+
+    result = await db.scalars(query)
+
+    return list(result.all())
