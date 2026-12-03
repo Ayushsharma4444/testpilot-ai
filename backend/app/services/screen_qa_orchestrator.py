@@ -30,6 +30,35 @@ from app.services.finding_consolidation import (
     consolidate_screen_findings,
 )
 
+def json_safe(value):
+
+    if isinstance(value, datetime):
+        return value.isoformat()
+
+    if isinstance(value, UUID):
+        return str(value)
+
+    if isinstance(value, dict):
+        return {
+            key: json_safe(item)
+            for key, item in value.items()
+        }
+
+    if isinstance(value, list):
+        return [
+            json_safe(item)
+            for item in value
+        ]
+
+    if isinstance(value, tuple):
+        return [
+            json_safe(item)
+            for item in value
+        ]
+
+    return value
+
+
 def get_application_base_url(
     project: Project,
 ) -> str | None:
@@ -466,18 +495,16 @@ async def run_screen_qa(
         "summary"
     )
 
-    execution.visual_metrics = visual_result.get(
-        "metrics"
+    execution.visual_metrics = json_safe(
+        visual_result.get("metrics")
     )
 
-    execution.visual_findings = visual_result.get(
-        "findings",
-        [],
+    execution.visual_findings = json_safe(
+        visual_result.get("findings", [])
     )
 
-    execution.visual_observations = visual_result.get(
-        "observations",
-        [],
+    execution.visual_observations = json_safe(
+        visual_result.get("observations", [])
     )
 
     execution.actual_screenshot_path = (
@@ -506,7 +533,7 @@ async def run_screen_qa(
         )
     )
 
-    execution.functional_summary = (
+    execution.functional_summary = json_safe(
         functional_result
     )
 
@@ -634,6 +661,7 @@ async def run_screen_qa(
     )
 
     execution.summary["finding_summary"] = finding_summary
+    execution.summary = json_safe(execution.summary)
 
     await db.commit()
 

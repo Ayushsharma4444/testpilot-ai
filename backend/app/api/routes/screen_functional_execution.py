@@ -595,20 +595,29 @@ async def get_screen_execution(
         )
 
     result = await db.execute(
-
-        select(FunctionalStepResult)
-
+        select(
+            FunctionalStepResult,
+            TestCase,
+            TestStep,
+        )
+        .join(
+            TestCase,
+            TestCase.id == FunctionalStepResult.test_case_id,
+        )
+        .join(
+            TestStep,
+            TestStep.id == FunctionalStepResult.test_step_id,
+        )
         .where(
             FunctionalStepResult.execution_id == execution_id
         )
-
         .order_by(
-            FunctionalStepResult.started_at
+            TestCase.traceability_id,
+            TestStep.step_no,
         )
-
     )
 
-    steps = result.scalars().all()
+    rows = result.all()
 
     return {
 
@@ -623,6 +632,18 @@ async def get_screen_execution(
         "functional_status": execution.functional_status,
 
         "visual_status": execution.visual_status,
+        "started_at": (
+            execution.started_at.isoformat()
+            if execution.started_at else None
+        ),
+
+        "completed_at": (
+            execution.completed_at.isoformat()
+            if execution.completed_at else None
+        ),
+
+        "browser": execution.browser,
+        "viewport": execution.viewport,
 
         "counts": {
 
@@ -647,32 +668,56 @@ async def get_screen_execution(
         },
 
         "summary": execution.summary,
+        "error_message": execution.error_message,
+
+        "visual": {
+            "status": execution.visual_status,
+            "verdict": execution.visual_verdict,
+            "summary": execution.visual_summary,
+            "metrics": execution.visual_metrics or {},
+            "findings": execution.visual_findings or [],
+            "observations": execution.visual_observations or [],
+        },
 
         "step_results": [
 
             {
-
                 "id": str(item.id),
 
-                "test_case_id": str(item.test_case_id),
+                "test_case_id": str(case.id),
+                "traceability_id": case.traceability_id,
+                "scenario": case.scenario,
+                "dr_no": case.dr_no,
+                "priority": case.priority,
+                "severity": case.severity,
 
-                "test_step_id": str(item.test_step_id),
+                "test_step_id": str(step.id),
+                "step_no": step.step_no,
+                "test_step": step.test_step,
 
                 "status": item.status,
 
                 "expected_result": item.expected_result,
-
                 "actual_result": item.actual_result,
 
                 "error_message": item.error_message,
+                "action_results": item.action_results,
 
                 "screenshot_path": item.screenshot_path,
-
                 "duration_ms": item.duration_ms,
 
+                "started_at": (
+                    item.started_at.isoformat()
+                    if item.started_at else None
+                ),
+
+                "completed_at": (
+                    item.completed_at.isoformat()
+                    if item.completed_at else None
+            ),
             }
 
-            for item in steps
+            for item, case, step in rows
 
         ],
 

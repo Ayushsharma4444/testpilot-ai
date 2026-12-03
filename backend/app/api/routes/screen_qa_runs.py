@@ -1,3 +1,5 @@
+import logging
+
 from uuid import UUID
 
 from fastapi import (
@@ -22,6 +24,8 @@ from app.services.screen_qa_orchestrator import (
     run_screen_qa,
 )
 
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter(
     prefix="/api",
@@ -137,10 +141,10 @@ async def start_screen_qa_run(
         )
 
     except Exception as exc:
-
+        logger.exception("Screen QA execution failed")
         raise HTTPException(
             status_code=500,
-            detail="Screen QA execution failed.",
+            detail=f"Screen QA execution failed: {exc}",
         ) from exc
 
 

@@ -19,6 +19,7 @@ import {
   understandDrDocument,
 } from "@/lib/api/screen-documents";
 import ScreenReviewPanel from "@/features/screens/components/screen-review-panel";
+import ScreenQARunPanel from "@/features/screens/components/screen-qa-run-panel";
 
 interface Props {
   projectId: string;
@@ -579,7 +580,8 @@ export function ScreenConfigurationPage({
         </section>
 
         <ScreenReviewPanel screenId={screenId} />
-
+        <ScreenQARunPanel screenId={screenId} />
+        
       </div>
     </AppLayout>
   );

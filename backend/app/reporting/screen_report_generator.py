@@ -618,7 +618,7 @@ def write_table_sheet(
         0,
         0,
         headers,
-        workbook.formats["header"],
+        workbook.custom_formats["header"],
     )
 
     for row_index, row in enumerate(rows, start=1):
@@ -629,7 +629,7 @@ def write_table_sheet(
                 row_index,
                 col_index,
                 safe_text(value),
-                workbook.formats["cell"],
+                workbook.custom_formats["cell"],
             )
 
     if headers:
@@ -666,7 +666,7 @@ def create_summary_sheet(
 
     sheet = workbook.add_worksheet("Summary")
 
-    formats = workbook.formats
+    formats = workbook.custom_formats
 
     sheet.merge_range(
         "A1:D2",
@@ -822,7 +822,7 @@ def create_evidence_sheet(
 
     sheet.freeze_panes(3, 0)
 
-    formats = workbook.formats
+    formats = workbook.custom_formats
 
     sheet.merge_range(
         "A1:J2",
@@ -978,7 +978,7 @@ def generate_excel_from_data(
 
     )
 
-    workbook.formats = create_formats(
+    workbook.custom_formats = create_formats(
         workbook
     )
 

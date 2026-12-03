@@ -1,3 +1,4 @@
+import logging
 import mimetypes
 
 from uuid import UUID
@@ -37,6 +38,8 @@ EXCEL_MEDIA_TYPE = (
     "application/vnd.openxmlformats-officedocument."
     "spreadsheetml.sheet"
 )
+
+logger = logging.getLogger(__name__)
 
 
 # --------------------------------------------------
@@ -99,10 +102,10 @@ async def generate_screen_excel_report(
         )
 
     except Exception as exc:
-
+        logger.exception("Error generating screen Excel report")
         raise HTTPException(
             status_code=500,
-            detail="Screen Excel report generation failed.",
+            detail=f"Screen Excel report generation failed: {exc}",
         ) from exc
 
 
